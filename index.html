@@ -4,16 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>VREN – Valley Real Estate Network | Pleasanton, Dublin & Sunol</title>
-  <meta name="description" content="Valley Real Estate Network (VREN) — the Tri-Valley's weekly real estate marketing meeting for Pleasanton, Dublin & Sunol professionals. Every Friday morning at Sidetrack Bar & Grill." />
+  <meta name="description" content="Valley Real Estate Network (VREN): the Tri-Valley's weekly real estate marketing meeting for Pleasanton, Dublin & Sunol professionals. Friday mornings at Sidetrack Bar & Grill in Pleasanton." />
   <meta property="og:title" content="VREN – Valley Real Estate Network" />
-  <meta property="og:description" content="Weekly real estate networking for Pleasanton, Dublin & Sunol. Every Friday morning at Sidetrack Bar & Grill." />
+  <meta property="og:description" content="Weekly real estate networking for Pleasanton, Dublin & Sunol. Friday mornings at Sidetrack Bar & Grill." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="images/vren-logo.png" />
+  <meta property="og:image" content="https://www.valleyrealestatenetwork.com/images/vren-logo.png" />
+  <meta property="og:url" content="https://www.valleyrealestatenetwork.com/" />
   <link rel="icon" type="image/png" href="images/vren-logo.png" />
   <link rel="apple-touch-icon" href="images/vren-logo.png" />
   <!-- Font upgrade: Outfit (body) + DM Serif Display (headings) -->
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script>document.documentElement.classList.add('js');</script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -36,7 +38,7 @@
       --shadow-teal: rgba(40,168,154,0.18);
     }
 
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; scroll-padding-top: 76px; }
 
     body {
       font-family: 'Outfit', sans-serif;
@@ -85,7 +87,7 @@
     .nav-links { display: flex; gap: 28px; list-style: none; }
     .nav-links a {
       color: rgba(255,255,255,0.65); text-decoration: none;
-      font-size: 0.78rem; font-weight: 500; letter-spacing: 1.2px;
+      font-size: 0.82rem; font-weight: 500; letter-spacing: 1.2px;
       text-transform: uppercase; transition: color 0.2s;
       position: relative; padding-bottom: 2px;
     }
@@ -105,7 +107,8 @@
     }
     .nav-cta:hover { background: var(--teal-dark); transform: translateY(-1px); box-shadow: 0 4px 18px var(--shadow-teal); }
     .nav-cta:active { transform: translateY(0) scale(0.98); }
-    .nav-hamburger { display: none; color: white; font-size: 1.4rem; cursor: pointer; padding: 4px; }
+    .nav-hamburger { display: none; color: white; font-size: 1.4rem; cursor: pointer; padding: 8px 10px; background: none; border: 0; }
+    .nav-li-cta { display: none; }
 
     /* ── HERO ── */
     .hero {
@@ -181,6 +184,14 @@
     }
     .pill:hover { border-color: var(--teal); background: rgba(40,168,154,0.1); }
     .pill i { color: var(--teal-light); margin-right: 6px; }
+    .next-meeting {
+      display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center;
+      background: rgba(40,168,154,0.16); border: 1px solid rgba(61,196,181,0.55);
+      color: white; padding: 11px 22px; border-radius: 100px;
+      font-size: 1rem; font-weight: 500; margin-bottom: 32px; backdrop-filter: blur(8px);
+    }
+    .next-meeting i { color: var(--teal-light); }
+    .next-meeting strong { color: var(--teal-light); font-weight: 600; }
     .hero-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
     .btn-primary {
       background: var(--teal); color: white;
@@ -239,7 +250,7 @@
     section { padding: 100px 48px; }
     .section-label {
       text-align: center; color: var(--teal);
-      font-size: 0.7rem; font-weight: 600; letter-spacing: 4px;
+      font-size: 0.76rem; font-weight: 600; letter-spacing: 4px;
       text-transform: uppercase; margin-bottom: 12px;
     }
     .section-title {
@@ -253,17 +264,17 @@
     .section-title.light { color: white; }
     .section-sub {
       text-align: center; max-width: 580px; margin: 0 auto 56px;
-      color: #6b6b6b; font-size: 0.97rem; line-height: 1.8; font-weight: 400;
+      color: #555; font-size: 1.06rem; line-height: 1.75; font-weight: 400;
       text-wrap: pretty;
     }
     .divider { width: 40px; height: 2px; background: var(--teal); margin: 0 auto 16px; }
 
     /* ── SCROLL REVEAL ── */
-    .reveal {
+    .js .reveal {
       opacity: 0; transform: translateY(28px);
       transition: opacity 0.65s cubic-bezier(0.22,1,0.36,1), transform 0.65s cubic-bezier(0.22,1,0.36,1);
     }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .js .reveal.visible { opacity: 1; transform: translateY(0); }
     .reveal-delay-1 { transition-delay: 0.1s; }
     .reveal-delay-2 { transition-delay: 0.2s; }
     .reveal-delay-3 { transition-delay: 0.3s; }
@@ -280,21 +291,21 @@
       border-bottom: 1px solid rgba(40,168,154,0.2);
     }
     .green-banner i { color: var(--teal); font-size: 1.1rem; }
-    .green-banner p { color: rgba(255,255,255,0.82); font-size: 0.88rem; font-weight: 400; }
+    .green-banner p { color: rgba(255,255,255,0.85); font-size: 0.95rem; font-weight: 400; }
     .green-banner a { color: var(--teal-light); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(40,168,154,0.4); transition: border-color 0.2s; }
     .green-banner a:hover { border-color: var(--teal); }
 
     /* ── ABOUT ── */
     .about { background: var(--off-white); }
     .about-inner { max-width: 1000px; margin: 0 auto; }
-    .about-text p { color: #4a4a4a; line-height: 1.9; margin-bottom: 18px; font-size: 0.97rem; font-weight: 400; }
+    .about-text p { color: #444; line-height: 1.85; margin-bottom: 18px; font-size: 1.06rem; font-weight: 400; }
     .about-features {
       display: grid; grid-template-columns: repeat(3, 1fr);
       gap: 12px; margin-top: 40px;
     }
     .feature-item {
       display: flex; align-items: center; gap: 12px;
-      font-size: 0.88rem; font-weight: 500; color: #1a1a1a;
+      font-size: 0.96rem; font-weight: 500; color: #1a1a1a;
       padding: 16px 18px; background: white; border-radius: 6px;
       border-left: 3px solid var(--teal);
       box-shadow: 0 2px 12px rgba(0,0,0,0.05);
@@ -312,8 +323,8 @@
       pointer-events: none;
     }
     .meeting-grid {
-      display: grid; grid-template-columns: repeat(3, 1fr);
-      gap: 2px; max-width: 900px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 2px; max-width: 1080px; margin: 0 auto;
       border: 1px solid rgba(255,255,255,0.06); border-radius: 8px; overflow: hidden;
     }
     .meeting-card {
@@ -328,14 +339,18 @@
       width: 40px; height: 2px; background: var(--teal);
     }
     .meeting-card i { font-size: 1.6rem; color: var(--teal); margin-bottom: 14px; }
-    .meeting-card h3 { color: rgba(255,255,255,0.5); font-size: 0.72rem; font-weight: 600; letter-spacing: 2px; margin-bottom: 10px; text-transform: uppercase; }
-    .meeting-card .big { font-family: 'DM Serif Display', serif; font-size: 1.6rem; font-weight: 400; color: white; margin-bottom: 6px; letter-spacing: -0.01em; }
-    .meeting-card p { color: rgba(255,255,255,0.5); font-size: 0.83rem; line-height: 1.65; font-weight: 400; }
+    .meeting-card h3 { color: rgba(255,255,255,0.65); font-size: 0.8rem; font-weight: 600; letter-spacing: 2px; margin-bottom: 10px; text-transform: uppercase; }
+    .meeting-card .big { font-family: 'DM Serif Display', serif; font-size: 1.9rem; font-weight: 400; color: white; margin-bottom: 6px; letter-spacing: -0.01em; }
+    .meeting-card p { color: rgba(255,255,255,0.68); font-size: 0.94rem; line-height: 1.6; font-weight: 400; }
+    .meeting-card .fp { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.88rem; }
+    .meeting-card .fp strong { color: white; font-weight: 600; }
+    .meeting-card a.mc-link { color: var(--teal-light); font-weight: 600; text-decoration: none; display: inline-block; margin-top: 6px; }
+    .meeting-card a.mc-link:hover { color: white; }
     .meeting-note {
       max-width: 760px; margin: 40px auto 0;
       background: rgba(40,168,154,0.08); border: 1px solid rgba(40,168,154,0.25);
       border-radius: 6px; padding: 20px 26px; text-align: center;
-      color: rgba(255,255,255,0.65); font-size: 0.85rem; line-height: 1.75;
+      color: rgba(255,255,255,0.72); font-size: 0.93rem; line-height: 1.75;
     }
     .no-meeting-block {
       max-width: 760px; margin: 36px auto 0;
@@ -343,20 +358,20 @@
       border-radius: 10px; padding: 28px 32px;
     }
     .no-meeting-block h4 {
-      font-size: 0.72rem; font-weight: 600; letter-spacing: 2px; text-transform: uppercase;
-      color: rgba(255,255,255,0.45); margin-bottom: 18px; display: flex; align-items: center; gap: 8px;
+      font-size: 0.8rem; font-weight: 600; letter-spacing: 2px; text-transform: uppercase;
+      color: rgba(255,255,255,0.6); margin-bottom: 18px; display: flex; align-items: center; gap: 8px;
     }
     .no-meeting-block h4 i { color: var(--teal); font-size: 0.85rem; }
-    .no-meeting-year { font-size: 0.65rem; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--teal); margin: 16px 0 10px; }
+    .no-meeting-year { font-size: 0.74rem; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--teal); margin: 16px 0 10px; }
     .no-meeting-year:first-of-type { margin-top: 0; }
     .no-meeting-list { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
     .no-meeting-list li {
       background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
-      border-radius: 6px; padding: 7px 13px; font-size: 0.78rem; color: rgba(255,255,255,0.7);
+      border-radius: 6px; padding: 7px 13px; font-size: 0.88rem; color: rgba(255,255,255,0.75);
       white-space: nowrap;
     }
     .no-meeting-list li .nm-date { font-weight: 600; color: white; margin-right: 4px; }
-    .no-meeting-list li .nm-reason { color: var(--teal-light); font-size: 0.73rem; }
+    .no-meeting-list li .nm-reason { color: var(--teal-light); font-size: 0.82rem; }
 
     /* ── BROKER TOUR ── */
     .broker { background: var(--off-white); }
@@ -368,70 +383,57 @@
     .broker-card-header { background: var(--dark); padding: 24px 28px; display: flex; align-items: center; gap: 14px; }
     .broker-card-header i { color: var(--teal); font-size: 1.6rem; flex-shrink: 0; }
     .broker-card-header h3 { color: white; font-family: 'DM Serif Display', serif; font-size: 1.3rem; font-weight: 400; }
-    .broker-card-header p { color: rgba(255,255,255,0.5); font-size: 0.82rem; margin-top: 2px; }
+    .broker-card-header p { color: rgba(255,255,255,0.65); font-size: 0.9rem; margin-top: 2px; }
     .broker-card-body { padding: 24px 28px; }
-    .broker-row { display: flex; justify-content: space-between; align-items: flex-start; padding: 12px 0; border-bottom: 1px solid #f0f0f0; font-size: 0.88rem; gap: 12px; }
+    .broker-row { display: flex; justify-content: space-between; align-items: flex-start; padding: 12px 0; border-bottom: 1px solid #f0f0f0; font-size: 0.96rem; gap: 12px; }
     .broker-row:last-child { border-bottom: none; }
-    .broker-row .label { color: #999; font-weight: 500; flex-shrink: 0; }
+    .broker-row .label { color: #6f6f6f; font-weight: 500; flex-shrink: 0; }
     .broker-row .value { font-weight: 600; color: #1a1a1a; text-align: right; }
     .broker-row .value.teal { color: var(--teal); }
     .broker-cta { padding: 0 28px 28px; }
     .super-tour { background: var(--dark); padding: 28px; }
     .super-tour h3 { font-family: 'DM Serif Display', serif; font-size: 1.4rem; font-weight: 400; color: var(--teal-light); margin-bottom: 6px; letter-spacing: -0.01em; }
     .super-tour .entry-fee { font-family: 'DM Serif Display', serif; font-size: 2.2rem; font-weight: 400; color: white; letter-spacing: -0.02em; margin-bottom: 2px; }
-    .super-tour .entry-label { font-size: 0.75rem; color: rgba(255,255,255,0.4); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 16px; font-weight: 500; }
-    .super-tour p { color: rgba(255,255,255,0.65); font-size: 0.88rem; line-height: 1.75; margin-bottom: 10px; }
+    .super-tour .entry-label { font-size: 0.8rem; color: rgba(255,255,255,0.6); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 16px; font-weight: 500; }
+    .super-tour p { color: rgba(255,255,255,0.75); font-size: 0.96rem; line-height: 1.75; margin-bottom: 10px; }
     .tour-steps { list-style: none; margin-top: 14px; }
-    .tour-steps li { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; color: rgba(255,255,255,0.65); font-size: 0.86rem; line-height: 1.65; border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .tour-steps li { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; color: rgba(255,255,255,0.75); font-size: 0.94rem; line-height: 1.6; border-bottom: 1px solid rgba(255,255,255,0.06); }
     .tour-steps li:last-child { border-bottom: none; }
     .tour-steps li i { color: var(--teal); margin-top: 3px; flex-shrink: 0; font-size: 0.75rem; }
-    .win-note { font-size: 0.78rem; color: var(--gold); font-style: italic; margin-top: 14px; opacity: 0.85; }
+    .win-note { font-size: 0.9rem; color: var(--gold); font-style: italic; margin-top: 14px; opacity: 0.85; }
 
-    /* ── SIDETRACK ── */
-    .sidetrack { background: white; }
-    .sidetrack-inner { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 55% 1fr; gap: 64px; align-items: center; }
-    .sidetrack-img-wrap {
-      border-radius: 8px; overflow: hidden;
-      box-shadow: 0 16px 48px rgba(0,0,0,0.14), 0 4px 16px rgba(0,0,0,0.08);
-    }
-    .sidetrack-img-wrap img { width: 100%; display: block; transition: transform 0.6s ease; }
+    /* ── VISIT & CONTACT (venue + contact merged) ── */
+    .visit { background: white; }
+    .visit-grid { max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px; align-items: start; }
+    .sidetrack-img-wrap { border-radius: 8px; overflow: hidden; box-shadow: 0 16px 48px rgba(0,0,0,0.14), 0 4px 16px rgba(0,0,0,0.08); margin-bottom: 26px; }
+    .sidetrack-img-wrap img { width: 100%; display: block; aspect-ratio: 16 / 9; object-fit: cover; transition: transform 0.6s ease; }
     .sidetrack-img-wrap:hover img { transform: scale(1.03); }
-    .sidetrack-text h2 { font-family: 'DM Serif Display', serif; font-size: 2rem; font-weight: 400; margin-bottom: 10px; color: #0d0d0d; letter-spacing: -0.02em; }
-    .sidetrack-text .tagline { font-style: italic; color: var(--teal); font-size: 1rem; font-weight: 400; margin-bottom: 20px; display: block; font-family: 'DM Serif Display', serif; }
-    .sidetrack-text p { color: #555; line-height: 1.85; font-size: 0.94rem; margin-bottom: 14px; }
-    .sidetrack-info { margin: 22px 0; }
-    .sidetrack-info-row { display: flex; gap: 12px; align-items: flex-start; padding: 10px 0; font-size: 0.88rem; border-bottom: 1px solid #f0f0f0; color: #444; }
-    .sidetrack-info-row i { color: var(--teal); width: 16px; margin-top: 2px; flex-shrink: 0; font-size: 0.85rem; }
-    .sidetrack-socials { display: flex; gap: 10px; margin-top: 22px; flex-wrap: wrap; }
-    .social-btn { display: inline-flex; align-items: center; gap: 7px; padding: 9px 18px; border-radius: 4px; font-size: 0.8rem; font-weight: 600; text-decoration: none; letter-spacing: 0.3px; transition: opacity 0.2s, transform 0.15s; }
+    .visit-venue h3 { font-family: 'DM Serif Display', serif; font-size: 1.9rem; font-weight: 400; color: #0d0d0d; letter-spacing: -0.02em; }
+    .visit-venue .tagline { font-style: italic; color: var(--teal-dark); font-size: 1.05rem; display: block; font-family: 'DM Serif Display', serif; margin: 2px 0 14px; }
+    .visit-venue p { color: #444; line-height: 1.8; font-size: 1.02rem; margin-bottom: 14px; }
+    .sidetrack-info-row { display: flex; gap: 12px; align-items: flex-start; padding: 10px 0; font-size: 0.98rem; border-bottom: 1px solid #eee; color: #333; }
+    .sidetrack-info-row i { color: var(--teal); width: 16px; margin-top: 4px; flex-shrink: 0; font-size: 0.9rem; }
+    .sidetrack-info-row a { color: var(--teal-dark); text-decoration: none; font-weight: 600; }
+    .sidetrack-info-row a:hover { text-decoration: underline; }
+    .venue-links { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 16px; font-size: 0.95rem; }
+    .venue-links a { color: #333; text-decoration: none; font-weight: 600; }
+    .venue-links a i { color: var(--teal); margin-right: 6px; }
+    .venue-links a:hover { color: var(--teal-dark); }
+    .contact-list { background: var(--off-white); border-radius: 10px; padding: 8px 26px; margin-bottom: 22px; }
+    .contact-info-item { display: flex; gap: 16px; align-items: flex-start; padding: 18px 0; border-bottom: 1px solid #e6e4e0; }
+    .contact-info-item:last-child { border-bottom: none; }
+    .ci-icon { width: 42px; height: 42px; border-radius: 8px; background: var(--teal-muted); display: flex; align-items: center; justify-content: center; color: var(--teal-dark); font-size: 1rem; flex-shrink: 0; }
+    .ci-text h4 { font-weight: 600; color: #111; margin-bottom: 3px; font-size: 1rem; }
+    .ci-text p { color: #555; font-size: 0.96rem; line-height: 1.6; }
+    .ci-text a { color: var(--teal-dark); text-decoration: none; font-size: 0.96rem; font-weight: 500; overflow-wrap: anywhere; }
+    .ci-text a:hover { text-decoration: underline; }
+    .map-embed iframe { width: 100%; height: 240px; border: none; border-radius: 8px; filter: grayscale(20%); display: block; background: #eceae6; }
+    .follow-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+    .follow-row span { font-size: 0.95rem; font-weight: 600; color: #333; margin-right: 4px; }
+    .social-btn { display: inline-flex; align-items: center; gap: 7px; padding: 10px 18px; border-radius: 4px; font-size: 0.88rem; font-weight: 600; text-decoration: none; letter-spacing: 0.3px; transition: opacity 0.2s, transform 0.15s; }
     .social-btn:hover { opacity: 0.88; transform: translateY(-1px); }
-    .social-btn:active { transform: scale(0.97); }
     .social-btn.fb { background: #1877F2; color: white; }
     .social-btn.ig { background: linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); color: white; }
-    .social-btn.web { background: var(--dark); color: white; }
-
-    /* ── VREN SOCIAL ── */
-    .vren-social { background: var(--off-white); }
-    .vren-social-inner { max-width: 860px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-    .social-card {
-      background: white; border-radius: 8px; padding: 36px 32px; text-align: center;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
-      transition: transform 0.25s, box-shadow 0.25s;
-      border-top: 3px solid transparent;
-    }
-    .social-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.1); }
-    .social-card.fb-card { border-top-color: #1877F2; }
-    .social-card.ig-card { border-top-color: #e1306c; }
-    .social-card i { font-size: 2.2rem; margin-bottom: 16px; }
-    .social-card.fb-card i { color: #1877F2; }
-    .social-card.ig-card i { color: #e1306c; }
-    .social-card h3 { font-weight: 600; font-size: 1rem; margin-bottom: 6px; color: #0d0d0d; }
-    .social-card p { color: #888; font-size: 0.87rem; margin-bottom: 20px; line-height: 1.6; }
-    .social-card a { display: inline-block; padding: 10px 26px; border-radius: 4px; font-weight: 600; font-size: 0.8rem; letter-spacing: 0.3px; text-decoration: none; color: white; transition: opacity 0.2s, transform 0.15s; }
-    .social-card a:hover { opacity: 0.88; transform: translateY(-1px); }
-    .social-card a:active { transform: scale(0.97); }
-    .social-card.fb-card a { background: #1877F2; }
-    .social-card.ig-card a { background: linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); }
 
     /* ── SPONSOR ── */
     .sponsor { background: var(--dark); position: relative; overflow: hidden; }
@@ -440,57 +442,71 @@
       background: radial-gradient(ellipse at 80% 80%, rgba(40,168,154,0.07) 0%, transparent 55%);
       pointer-events: none;
     }
-    .sponsor-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 960px; margin: 0 auto; }
+    .sp-group { max-width: 1140px; margin: 0 auto 56px; position: relative; }
+    .sp-head { display: flex; align-items: baseline; justify-content: space-between; gap: 6px 24px; flex-wrap: wrap; border-bottom: 1px solid rgba(255,255,255,0.12); padding-bottom: 14px; margin-bottom: 30px; }
+    .sp-head h3 { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 1.7rem; color: white; letter-spacing: -0.01em; }
+    .sp-head p { color: rgba(255,255,255,0.68); font-size: 1rem; }
+    .sp-grid { display: grid; gap: 20px; }
+    .sp-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .sp-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .sponsor-card {
-      background: rgba(255,255,255,0.04); border-radius: 8px; padding: 32px 20px; text-align: center;
-      border: 1px solid rgba(255,255,255,0.07); position: relative;
+      background: rgba(255,255,255,0.045); border-radius: 10px; padding: 32px 22px 24px; text-align: center;
+      border: 1px solid rgba(255,255,255,0.09); position: relative;
+      display: flex; flex-direction: column;
       transition: transform 0.25s, background 0.2s, box-shadow 0.25s;
     }
-    .sponsor-card:hover { transform: translateY(-6px); background: rgba(255,255,255,0.07); box-shadow: 0 16px 40px rgba(0,0,0,0.3); }
-    .sponsor-card.featured { border-color: var(--teal); box-shadow: 0 0 0 1px rgba(40,168,154,0.3), inset 0 1px 0 rgba(40,168,154,0.2); }
+    .sponsor-card:hover { transform: translateY(-4px); background: rgba(255,255,255,0.07); box-shadow: 0 16px 40px rgba(0,0,0,0.3); }
+    .sponsor-card.featured { border-color: var(--teal); background: rgba(40,168,154,0.09); box-shadow: 0 0 0 1px rgba(40,168,154,0.3); }
     .sponsor-badge {
-      position: absolute; top: -11px; left: 50%; transform: translateX(-50%);
-      background: var(--teal); color: white; font-size: 0.66rem;
+      position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+      background: var(--teal); color: white; font-size: 0.74rem;
       font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
-      padding: 3px 14px; border-radius: 2px; white-space: nowrap;
+      padding: 4px 14px; border-radius: 3px; white-space: nowrap;
     }
-    .sponsor-card h3 { color: rgba(255,255,255,0.55); font-size: 0.75rem; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 16px; }
-    .sponsor-price { font-family: 'DM Serif Display', serif; font-size: 2.6rem; font-weight: 400; color: white; line-height: 1; letter-spacing: -0.02em; }
-    .sponsor-period { color: rgba(255,255,255,0.35); font-size: 0.75rem; margin-bottom: 16px; }
-    .sponsor-card p { color: rgba(255,255,255,0.5); font-size: 0.83rem; line-height: 1.7; margin-bottom: 14px; }
-    .sponsor-benefits { list-style: none; margin-top: 14px; text-align: left; }
-    .sponsor-benefits li { display: flex; gap: 9px; align-items: flex-start; padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,0.06); color: rgba(255,255,255,0.65); font-size: 0.82rem; line-height: 1.55; }
+    .sponsor-badge.muted { background: #3a3a3a; color: rgba(255,255,255,0.85); border: 1px solid rgba(255,255,255,0.15); }
+    .sponsor-card h4 { color: rgba(255,255,255,0.75); font-size: 0.86rem; font-weight: 600; letter-spacing: 1.4px; text-transform: uppercase; margin-bottom: 14px; }
+    .sponsor-price { font-family: 'DM Serif Display', serif; font-size: 2.7rem; font-weight: 400; color: white; line-height: 1; letter-spacing: -0.02em; }
+    .sponsor-period { color: rgba(255,255,255,0.6); font-size: 0.9rem; margin-top: 4px; }
+    .sp-save { color: var(--teal-light); font-size: 0.92rem; font-weight: 600; margin-top: 10px; }
+    .sponsor-benefits { list-style: none; margin: 18px 0 24px; text-align: left; }
+    .sponsor-benefits li { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.07); color: rgba(255,255,255,0.8); font-size: 0.93rem; line-height: 1.5; }
     .sponsor-benefits li:last-child { border-bottom: none; }
-    .sponsor-benefits li i { color: var(--teal); font-size: 0.7rem; margin-top: 4px; flex-shrink: 0; }
-    .sponsor-cta-wrap { text-align: center; margin-top: 44px; }
+    .sponsor-benefits li i { color: var(--teal); font-size: 0.75rem; margin-top: 5px; flex-shrink: 0; }
+    .sp-btn { margin-top: auto; display: block; padding: 12px 14px; border-radius: 4px; border: 1.5px solid rgba(61,196,181,0.6); color: var(--teal-light); font-weight: 600; font-size: 0.9rem; text-decoration: none; transition: background 0.2s, color 0.2s, border-color 0.2s; }
+    .sp-btn:hover { background: var(--teal); border-color: var(--teal); color: white; }
+    .sponsor-card.featured .sp-btn { background: var(--teal); border-color: var(--teal); color: white; }
+    .sponsor-card.featured .sp-btn:hover { background: var(--teal-dark); border-color: var(--teal-dark); }
     .sponsor-contact {
-      background: rgba(40,168,154,0.08); border: 1px solid rgba(40,168,154,0.25);
-      border-radius: 8px; padding: 28px; display: inline-block;
-      text-align: center; max-width: 460px;
+      max-width: 760px; margin: 0 auto; position: relative;
+      background: rgba(40,168,154,0.09); border: 1px solid rgba(40,168,154,0.3);
+      border-radius: 10px; padding: 24px 28px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px 28px; flex-wrap: wrap;
     }
-    .sponsor-contact p { color: rgba(255,255,255,0.6); margin-bottom: 6px; font-size: 0.87rem; }
-    .sponsor-contact .name { color: white; font-size: 1.05rem; font-weight: 600; margin-bottom: 6px; }
-    .sponsor-contact a { color: var(--teal-light); text-decoration: none; font-weight: 500; transition: color 0.2s; }
+    .sponsor-contact p { color: rgba(255,255,255,0.75); font-size: 0.98rem; }
+    .sponsor-contact .name { color: white; font-size: 1.15rem; font-weight: 600; margin: 2px 0; }
+    .sponsor-contact .sc-links { display: flex; flex-direction: column; gap: 4px; text-align: right; }
+    .sponsor-contact a { color: var(--teal-light); text-decoration: none; font-weight: 600; font-size: 0.98rem; transition: color 0.2s; overflow-wrap: anywhere; }
     .sponsor-contact a:hover { color: white; }
-    .flyer-note { max-width: 760px; margin: 28px auto 0; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 6px; padding: 18px 24px; text-align: center; color: rgba(255,255,255,0.42); font-size: 0.82rem; line-height: 1.75; }
+    .flyer-note { max-width: 760px; margin: 22px auto 0; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 6px; padding: 18px 24px; text-align: center; color: rgba(255,255,255,0.65); font-size: 0.9rem; line-height: 1.7; position: relative; }
 
     /* ── ANNUAL SPONSORS ── */
     .annual-sponsors { background: var(--off-white); }
-    .annual-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; max-width: 1100px; margin: 0 auto; }
-    .annual-card {
-      position: relative;
-      background: white; border-radius: 8px; padding: 18px 16px;
-      border: 1px solid #ebebeb;
-      transition: box-shadow 0.2s, transform 0.2s, border-color 0.2s;
-    }
-    .annual-card:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.08); transform: translateY(-2px); border-color: var(--teal); }
-    .annual-card .ac-name { font-weight: 700; font-size: 0.88rem; color: #111; margin-bottom: 2px; }
-    .annual-card .ac-company { font-size: 0.76rem; color: var(--teal); font-weight: 600; margin-bottom: 10px; min-height: 18px; }
-    .annual-card .ac-contact { display: flex; flex-direction: column; gap: 3px; align-items: flex-start; }
-    .annual-card .ac-contact a { font-size: 0.75rem; color: #666; text-decoration: none; transition: color 0.2s; width: fit-content; }
-    .annual-card .ac-contact a:hover { color: var(--teal); }
-    .ac-web-icon { position: absolute; top: 12px; right: 12px; width: 26px; height: 26px; display: flex; align-items: center; justify-content: center; background: var(--teal); border-radius: 50%; color: white; font-size: 0.7rem; text-decoration: none; transition: background 0.2s, transform 0.2s; }
-    .ac-web-icon:hover { background: var(--teal-dark); transform: scale(1.12); }
+    .ac-jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 1000px; margin: -24px auto 44px; }
+    .ac-jump a { background: white; border: 1px solid #e2e0dc; border-radius: 100px; padding: 8px 16px; font-size: 0.92rem; font-weight: 500; color: #222; text-decoration: none; transition: border-color 0.2s, color 0.2s; }
+    .ac-jump a span { color: var(--teal-dark); font-weight: 700; margin-left: 4px; }
+    .ac-jump a:hover { border-color: var(--teal); color: var(--teal-dark); }
+    .ac-groups { columns: 2 400px; column-gap: 24px; max-width: 1140px; margin: 0 auto; }
+    .ac-group { break-inside: avoid; background: white; border: 1px solid #e8e6e2; border-radius: 10px; padding: 18px 22px 6px; margin: 0 0 24px; }
+    .ac-cat { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 1.35rem; color: #111; padding-bottom: 8px; border-bottom: 2px solid var(--teal); }
+    .annual-card { position: relative; padding: 13px 44px 13px 0; border-bottom: 1px solid #eeece8; }
+    .annual-card:last-child { border-bottom: none; }
+    .annual-card .ac-name { font-weight: 700; font-size: 1rem; color: #111; display: inline; }
+    .annual-card .ac-company { font-size: 0.92rem; color: var(--teal-dark); font-weight: 600; display: inline; margin-left: 8px; }
+    .annual-card .ac-contact { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 4px; }
+    .annual-card .ac-contact a { font-size: 0.9rem; color: #555; text-decoration: none; transition: color 0.2s; overflow-wrap: anywhere; }
+    .annual-card .ac-contact a:hover { color: var(--teal-dark); }
+    .ac-web-icon { position: absolute; top: 50%; right: 0; transform: translateY(-50%); width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; background: var(--teal-muted); border-radius: 50%; color: var(--teal-dark); font-size: 0.85rem; text-decoration: none; transition: background 0.2s, color 0.2s; }
+    .ac-web-icon:hover { background: var(--teal); color: white; }
 
     /* ── COMMITTEE ── */
     .committee { background: var(--dark); position: relative; overflow: hidden; }
@@ -499,7 +515,7 @@
       background: radial-gradient(ellipse at 100% 0%, rgba(40,168,154,0.07) 0%, transparent 55%);
       pointer-events: none;
     }
-    .committee-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 860px; margin: 0 auto; }
+    .committee-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; max-width: 980px; margin: 0 auto; }
     .committee-card {
       text-align: center; padding: 30px 20px;
       background: rgba(255,255,255,0.04);
@@ -514,89 +530,97 @@
       font-size: 1.1rem; color: white; font-family: 'Outfit', sans-serif; font-weight: 700;
       letter-spacing: -0.5px;
     }
-    .committee-card h3 { font-size: 0.95rem; font-weight: 600; color: white; margin-bottom: 3px; }
-    .committee-card .role { font-size: 0.72rem; color: var(--teal-light); font-weight: 600; text-transform: uppercase; letter-spacing: 1.2px; margin-bottom: 6px; }
-    .committee-card .company { font-size: 0.78rem; color: rgba(255,255,255,0.35); font-weight: 500; margin-bottom: 8px; }
-    .committee-card a { color: var(--teal-light); text-decoration: none; font-size: 0.8rem; display: block; margin-top: 3px; transition: color 0.2s; }
+    .committee-card h3 { font-size: 1.04rem; font-weight: 600; color: white; margin-bottom: 3px; }
+    .committee-card .role { font-size: 0.78rem; color: var(--teal-light); font-weight: 600; text-transform: uppercase; letter-spacing: 1.2px; margin-bottom: 6px; }
+    .committee-card .company { font-size: 0.88rem; color: rgba(255,255,255,0.6); font-weight: 500; margin-bottom: 8px; }
+    .committee-card a { color: var(--teal-light); text-decoration: none; font-size: 0.88rem; overflow-wrap: anywhere; display: block; margin-top: 3px; transition: color 0.2s; }
     .committee-card a:hover { color: white; }
     .committee-social { display: flex; gap: 8px; margin-top: 10px; }
     .committee-social a { display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.6); font-size: 0.75rem; margin-top: 0; transition: background 0.2s, color 0.2s; }
     .committee-social a:hover { background: var(--teal); color: white; }
 
-    /* ── NONPROFIT ── */
-    .nonprofit-sponsor { background: var(--dark2); padding: 64px 48px; position: relative; overflow: hidden; }
-    .nonprofit-sponsor::before {
-      content: ''; position: absolute; inset: 0;
-      background: radial-gradient(ellipse at 50% 100%, rgba(40,168,154,0.07) 0%, transparent 60%);
-      pointer-events: none;
-    }
-    .nonprofit-inner { max-width: 620px; margin: 0 auto; text-align: center; position: relative; }
-    .nonprofit-inner p.label { font-size: 0.7rem; font-weight: 600; letter-spacing: 4px; text-transform: uppercase; color: var(--teal); margin-bottom: 28px; }
-    .nonprofit-inner img { max-width: 260px; margin: 0 auto 20px; display: block; }
-    .nonprofit-inner p.desc { color: rgba(255,255,255,0.55); font-size: 0.92rem; line-height: 1.8; }
-
-    /* ── CONTACT ── */
-    .contact { background: var(--dark); position: relative; overflow: hidden; }
-    .contact::before {
-      content: ''; position: absolute; inset: 0;
-      background: radial-gradient(ellipse at 0% 100%, rgba(40,168,154,0.07) 0%, transparent 50%);
-    }
-    .contact-inner { max-width: 860px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; position: relative; }
-    .contact-info-item { display: flex; gap: 16px; align-items: flex-start; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,0.07); }
-    .contact-info-item:last-child { border-bottom: none; }
-    .ci-icon { width: 42px; height: 42px; border-radius: 8px; background: rgba(40,168,154,0.15); border: 1px solid rgba(40,168,154,0.25); display: flex; align-items: center; justify-content: center; color: var(--teal-light); font-size: 0.95rem; flex-shrink: 0; }
-    .ci-text h4 { font-weight: 600; color: white; margin-bottom: 4px; font-size: 0.92rem; }
-    .ci-text p { color: rgba(255,255,255,0.5); font-size: 0.86rem; line-height: 1.65; }
-    .ci-text a { color: var(--teal-light); text-decoration: none; font-size: 0.86rem; transition: color 0.2s; }
-    .ci-text a:hover { color: white; }
-    .map-embed { margin-top: 4px; }
-    .map-embed iframe { width: 100%; height: 230px; border: none; border-radius: 8px; filter: grayscale(20%); }
-    .social-contact-box { margin-top: 20px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px 24px; }
-    .social-contact-box p { color: rgba(255,255,255,0.7); font-size: 0.87rem; font-weight: 500; margin-bottom: 12px; }
+    /* ── NONPROFIT (slim strip) ── */
+    .nonprofit-sponsor { background: var(--dark2); padding: 30px 48px; border-top: 1px solid rgba(255,255,255,0.06); }
+    .nonprofit-inner { max-width: 860px; margin: 0 auto; display: flex; align-items: center; justify-content: center; gap: 28px; }
+    .nonprofit-inner img { width: 130px; display: block; flex-shrink: 0; }
+    .nonprofit-inner p { color: rgba(255,255,255,0.72); font-size: 0.96rem; line-height: 1.7; }
+    .nonprofit-inner p strong { color: white; font-weight: 600; }
 
     /* ── FOOTER ── */
-    footer { background: var(--black); color: rgba(255,255,255,0.45); padding: 60px 48px 28px; }
+    footer { background: var(--black); color: rgba(255,255,255,0.6); padding: 60px 48px 28px; }
     .footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; max-width: 1080px; margin: 0 auto 44px; }
     .footer-brand img { height: 48px; margin-bottom: 14px; filter: brightness(0) invert(1); opacity: 0.7; }
-    .footer-brand p { font-size: 0.84rem; line-height: 1.75; max-width: 260px; }
-    .footer-col h4 { color: rgba(255,255,255,0.7); font-size: 0.72rem; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 18px; }
+    .footer-brand p { font-size: 0.92rem; line-height: 1.75; max-width: 260px; }
+    .footer-col h4 { color: rgba(255,255,255,0.8); font-size: 0.78rem; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 18px; }
     .footer-col ul { list-style: none; }
     .footer-col li { margin-bottom: 10px; }
-    .footer-col a { color: rgba(255,255,255,0.42); text-decoration: none; font-size: 0.85rem; transition: color 0.2s; }
+    .footer-col a { color: rgba(255,255,255,0.62); text-decoration: none; font-size: 0.93rem; transition: color 0.2s; }
     .footer-col a:hover { color: var(--teal-light); }
     .footer-bottom { border-top: 1px solid rgba(255,255,255,0.07); padding-top: 22px; max-width: 1080px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-    .footer-bottom p { font-size: 0.77rem; }
+    .footer-bottom p { font-size: 0.86rem; }
     .footer-socials { display: flex; gap: 14px; }
     .footer-socials a { color: rgba(255,255,255,0.3); font-size: 1rem; transition: color 0.2s; }
     .footer-socials a:hover { color: var(--teal-light); }
-    .footer-disclaimer { max-width: 1080px; margin: 18px auto 0; font-size: 0.74rem; color: rgba(255,255,255,0.25); line-height: 1.75; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 18px; }
+    .footer-disclaimer { max-width: 1080px; margin: 18px auto 0; font-size: 0.82rem; color: rgba(255,255,255,0.45); line-height: 1.75; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 18px; }
 
     /* ── FOCUS RING ── */
     :focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; border-radius: 3px; }
 
     /* ── RESPONSIVE ── */
+    @media (max-width: 1080px) {
+      .sp-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
     @media (max-width: 960px) {
       .about-features { grid-template-columns: 1fr 1fr; }
       .meeting-grid { grid-template-columns: 1fr 1fr; }
-      .broker-two-col, .sidetrack-inner, .contact-inner, .footer-top, .vren-social-inner { grid-template-columns: 1fr; }
-      .sponsor-grid { grid-template-columns: 1fr; }
+      .broker-two-col, .visit-grid { grid-template-columns: 1fr; }
+      .sp-3 { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; }
+      .sp-3 .sponsor-card { margin-top: 8px; }
       .footer-top { grid-template-columns: 1fr 1fr; }
+      .committee-grid { grid-template-columns: 1fr 1fr; }
       nav { padding: 0 22px; }
       .nav-links, .nav-cta { display: none; }
       .nav-hamburger { display: block; }
+      nav.open .nav-links {
+        display: flex; flex-direction: column; position: absolute; top: 68px; left: 0; right: 0;
+        background: rgba(13,13,13,0.98); padding: 22px 24px 26px; gap: 18px;
+        border-bottom: 1px solid rgba(40,168,154,0.3);
+      }
+      nav.open .nav-links a { font-size: 0.95rem; }
+      nav.open .nav-li-cta { display: block; margin-top: 6px; }
+      nav.open .nav-li-cta a { display: block; text-align: center; background: var(--teal); color: white; padding: 13px; border-radius: 4px; font-weight: 600; }
+      nav.open .nav-li-cta a::after { display: none; }
       section { padding: 72px 24px; }
       .info-bar { flex-direction: column; }
       .info-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.15); width: 100%; justify-content: center; }
       .green-banner { padding: 14px 24px; }
+      .sponsor-contact { flex-direction: column; text-align: center; }
+      .sponsor-contact .sc-links { text-align: center; }
     }
     @media (max-width: 600px) {
-      .about-features, .meeting-grid, .committee-grid { grid-template-columns: 1fr; }
-      .sponsor-grid { grid-template-columns: 1fr; }
+      .about-features, .meeting-grid, .committee-grid, .sp-4 { grid-template-columns: 1fr; }
       .footer-top { grid-template-columns: 1fr; }
-      .annual-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
       .annual-sponsors { overflow-x: hidden; }
-      .annual-card { min-width: 0; word-break: break-word; }
-      .hero-eyebrow { font-size: 0.62rem; letter-spacing: 2px; }
+      .hero-eyebrow { font-size: 0.68rem; letter-spacing: 2px; }
+      .next-meeting { font-size: 0.95rem; padding: 10px 18px; border-radius: 16px; }
+      .nonprofit-sponsor { padding: 28px 24px; }
+      .nonprofit-inner { flex-direction: column; text-align: center; gap: 14px; }
+      .contact-list { padding: 4px 18px; }
+      .ac-jump { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; margin: -28px -24px 32px; padding: 0 24px 6px; scrollbar-width: none; }
+      .ac-jump a { flex: none; }
+      .ac-group { padding: 14px 16px 4px; }
+      .annual-card { padding: 11px 40px 11px 0; }
+      .sp-group { margin-bottom: 40px; }
+      .sponsor-card { padding: 26px 18px 18px; }
+      .sponsor-price { font-size: 2.3rem; }
+      .sponsor-benefits { margin: 14px 0 18px; }
+      .sponsor-benefits li { padding: 6px 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .hero-slide { animation: none; transition: none; }
+      .js .reveal { opacity: 1; transform: none; transition: none; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
     }
   </style>
 </head>
@@ -605,22 +629,25 @@
 <a href="#main-content" class="skip-link">Skip to main content</a>
 
 <!-- NAV -->
-<nav>
-  <a href="#" class="nav-logo">
+<nav id="site-nav">
+  <a href="#home" class="nav-logo">
     <img src="images/vren-logo.png" alt="VREN logo" />
     <span>Valley Real Estate Network</span>
   </a>
-  <ul class="nav-links">
+  <ul class="nav-links" id="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#meeting">Meeting</a></li>
     <li><a href="#broker-tour">Broker Tour</a></li>
     <li><a href="#sponsor">Sponsorship</a></li>
-    <li><a href="#sidetrack">Venue</a></li>
+    <li><a href="#annual-sponsors">Sponsors</a></li>
     <li><a href="#contact">Contact</a></li>
+    <li class="nav-li-cta"><a href="#meeting">Attend a meeting</a></li>
   </ul>
-  <a href="#contact" class="nav-cta">Attend a meeting</a>
-  <div class="nav-hamburger" onclick="toggleMenu()" aria-label="Open menu"><i class="fas fa-bars"></i></div>
+  <a href="#meeting" class="nav-cta">Attend a meeting</a>
+  <button class="nav-hamburger" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
 </nav>
+
+<main id="main-content" tabindex="-1">
 
 <!-- HERO -->
 <section class="hero" id="home">
@@ -636,13 +663,8 @@
     <div class="hero-eyebrow"><span></span>Pleasanton · Dublin · Sunol<span></span></div>
     <img src="images/vren-logo.png" alt="VREN" class="hero-logo" />
     <h1>Valley Real Estate<br><em>Network</em></h1>
-    <p class="hero-sub">Where the Tri-Valley real estate community connects, collaborates, and grows — every Friday morning.</p>
-    <div class="hero-pills">
-      <span class="pill"><i class="fas fa-calendar-alt"></i>Friday mornings</span>
-      <span class="pill"><i class="fas fa-clock"></i>9 AM</span>
-      <span class="pill"><i class="fas fa-map-marker-alt"></i>Pleasanton</span>
-      <span class="pill"><i class="fas fa-ticket-alt"></i>$5 admission</span>
-    </div>
+    <p class="hero-sub">Where the Tri-Valley real estate community connects, collaborates, and grows on Friday mornings.</p>
+    <p class="next-meeting"><i class="fas fa-calendar-check"></i><span><span id="nm-label">Meetings</span>: <strong id="nm-date">most Friday mornings</strong> · 9 AM at Sidetrack, Pleasanton</span></p>
     <div class="hero-btns">
       <a href="#meeting" class="btn-primary">Meeting details</a>
       <a href="#contact" class="btn-outline">Get in touch</a>
@@ -673,7 +695,7 @@
     <div class="reveal"><div class="section-label">About VREN</div></div>
     <div class="reveal reveal-delay-1"><div class="divider"></div></div>
     <div class="reveal reveal-delay-1"><h2 class="section-title">Networking for the Tri-Valley real estate community</h2></div>
-    <div class="reveal reveal-delay-2"><p class="section-sub">Realtors®, affiliates, and professionals connect, learn, and build real relationships — every Friday morning in Pleasanton.</p></div>
+    <div class="reveal reveal-delay-2"><p class="section-sub">Realtors®, affiliates, and professionals connect, learn, and build real relationships on Friday mornings in Pleasanton.</p></div>
     <div class="about-text reveal reveal-delay-2" style="max-width:800px;margin:0 auto 0;">
       <p>The Valley Real Estate Network (VREN) is the weekly marketing meeting for real estate professionals in the Pleasanton, Dublin, and Sunol area. We bring together agents, lenders, title reps, and other professionals to connect, share listings, hear from quality guest speakers, and build the relationships that drive our market forward.</p>
       <p>Whether you're a seasoned agent or new to the Tri-Valley market, VREN is your go-to weekly touchpoint for staying informed and plugged in to the community.</p>
@@ -681,7 +703,7 @@
     <div class="about-features">
       <div class="feature-item reveal reveal-delay-1"><i class="fas fa-microphone-alt"></i>Weekly guest speakers</div>
       <div class="feature-item reveal reveal-delay-2"><i class="fas fa-route"></i>Broker tour listings</div>
-      <div class="feature-item reveal reveal-delay-3"><i class="fas fa-star"></i>Super Tour cash prizes</div>
+      <div class="feature-item reveal reveal-delay-3"><i class="fas fa-star"></i>SuperTour cash prizes</div>
       <div class="feature-item reveal reveal-delay-4"><i class="fas fa-bullhorn"></i>Community announcements</div>
       <div class="feature-item reveal reveal-delay-5"><i class="fas fa-users"></i>Panel discussions</div>
       <div class="feature-item reveal reveal-delay-6"><i class="fas fa-handshake"></i>Networking before & after</div>
@@ -692,15 +714,15 @@
 <!-- GREEN BANNER -->
 <div class="green-banner">
   <i class="fas fa-leaf"></i>
-  <p><strong>VREN has gone green.</strong> Access the tour sheet and all VREN info digitally at <a href="http://bayeast.org/wp-content/uploads/VREN-Toursheet.pdf" target="_blank">the tour sheet link</a>. See a committee member for help.</p>
+  <p><strong>VREN has gone green.</strong> Access the tour sheet and all VREN info digitally at <a href="http://bayeast.org/wp-content/uploads/VREN-Toursheet.pdf" target="_blank" rel="noopener">the tour sheet link</a>. See a committee member for help.</p>
 </div>
 
 <!-- MEETING DETAILS -->
-<section class="meeting" id="meeting" id="main-content">
+<section class="meeting" id="meeting">
   <div class="section-label reveal" style="color:var(--teal)">Weekly meeting</div>
   <div class="divider reveal reveal-delay-1"></div>
   <h2 class="section-title light reveal reveal-delay-1">Meeting details</h2>
-  <p class="section-sub reveal reveal-delay-2" style="color:rgba(255,255,255,0.5);">Join us Friday mornings for breakfast, networking, and everything happening in the Tri-Valley real estate market.</p>
+  <p class="section-sub reveal reveal-delay-2" style="color:rgba(255,255,255,0.7);">Join us Friday mornings for breakfast, networking, and everything happening in the Tri-Valley real estate market.</p>
   <div class="meeting-grid">
     <div class="meeting-card reveal reveal-delay-1">
       <i class="fas fa-calendar-alt"></i>
@@ -712,52 +734,45 @@
       <i class="fas fa-clock"></i>
       <h3>Time</h3>
       <div class="big">9 AM</div>
-      <p>Meeting 9–10 AM · Doors 8:30 AM</p>
+      <p>Meeting 9 to 10 AM<br>Doors open 8:30 AM</p>
     </div>
     <div class="meeting-card reveal reveal-delay-3">
       <i class="fas fa-ticket-alt"></i>
       <h3>Admission</h3>
       <div class="big">$5</div>
-      <p>Includes breakfast burrito or pastries + coffee or tea</p>
+      <p>Includes a breakfast burrito or pastries, plus coffee or tea</p>
+      <p class="fp">Coming most weeks? The <strong>Annual FastPass ($175)</strong> covers every 2027 meeting and pays for itself after 35 visits.<br><a class="mc-link" href="mailto:trinna.sycip@pmpmortgage.com?subject=VREN%202027%20Annual%20FastPass">Get a FastPass</a></p>
     </div>
     <div class="meeting-card reveal reveal-delay-4">
       <i class="fas fa-map-marker-alt"></i>
       <h3>Location</h3>
-      <p style="color:white;font-weight:600;font-size:0.97rem;margin-bottom:6px;">Sidetrack Bar & Grill</p>
+      <p style="color:white;font-weight:600;font-size:1.02rem;margin-bottom:6px;">Sidetrack Bar &amp; Grill</p>
       <p>30 W Angela St<br>Pleasanton, CA 94566</p>
-    </div>
-    <div class="meeting-card reveal reveal-delay-5">
-      <i class="fas fa-coffee"></i>
-      <h3>Includes</h3>
-      <p style="color:rgba(255,255,255,0.85);font-weight:500;">Breakfast burrito or pastries</p>
-      <p>Coffee or tea · Network before, during & after</p>
-    </div>
-    <div class="meeting-card reveal reveal-delay-6">
-      <i class="fas fa-envelope"></i>
-      <h3>Contact VREN</h3>
-      <p><a href="mailto:vren.sponsorship@gmail.com" style="color:var(--teal-light);text-decoration:none;font-weight:600;font-size:0.88rem;">vren.sponsorship@gmail.com</a></p>
+      <a class="mc-link" href="https://www.google.com/maps/search/?api=1&query=Sidetrack+Bar+%26+Grill+30+W+Angela+St+Pleasanton+CA+94566" target="_blank" rel="noopener">Get directions</a>
     </div>
   </div>
   <div class="no-meeting-block reveal">
     <h4><i class="fas fa-calendar-times"></i>No Meeting Dates</h4>
+    <!-- To add a no-meeting date: copy a line, then change BOTH the data-date (YYYY-MM-DD) and the visible label.
+         The "Next meeting" date at the top of the page reads these dates automatically, so nothing else needs updating. -->
     <div class="no-meeting-year">2026</div>
     <ul class="no-meeting-list">
-      <li><span class="nm-date">Dec 18</span></li>
-      <li><span class="nm-date">Dec 25</span><span class="nm-reason">Christmas</span></li>
+      <li data-date="2026-12-18"><span class="nm-date">Dec 18</span></li>
+      <li data-date="2026-12-25"><span class="nm-date">Dec 25</span><span class="nm-reason">Christmas</span></li>
     </ul>
     <div class="no-meeting-year">2027</div>
     <ul class="no-meeting-list">
-      <li><span class="nm-date">Jan 1</span><span class="nm-reason">New Year's Day</span></li>
-      <li><span class="nm-date">Feb 12</span></li>
-      <li><span class="nm-date">Mar 26</span><span class="nm-reason">Easter</span></li>
-      <li><span class="nm-date">May 28</span><span class="nm-reason">Memorial Day weekend</span></li>
-      <li><span class="nm-date">Jun 18</span><span class="nm-reason">Juneteenth</span></li>
-      <li><span class="nm-date">Jul 2</span><span class="nm-reason">4th of July</span></li>
-      <li><span class="nm-date">Sep 3</span><span class="nm-reason">Labor Day</span></li>
-      <li><span class="nm-date">Nov 12</span><span class="nm-reason">Veterans Day</span></li>
-      <li><span class="nm-date">Nov 26</span><span class="nm-reason">Black Friday</span></li>
-      <li><span class="nm-date">Dec 17</span></li>
-      <li><span class="nm-date">Dec 24</span><span class="nm-reason">Christmas Eve</span></li>
+      <li data-date="2027-01-01"><span class="nm-date">Jan 1</span><span class="nm-reason">New Year's Day</span></li>
+      <li data-date="2027-02-12"><span class="nm-date">Feb 12</span></li>
+      <li data-date="2027-03-26"><span class="nm-date">Mar 26</span><span class="nm-reason">Easter</span></li>
+      <li data-date="2027-05-28"><span class="nm-date">May 28</span><span class="nm-reason">Memorial Day weekend</span></li>
+      <li data-date="2027-06-18"><span class="nm-date">Jun 18</span><span class="nm-reason">Juneteenth</span></li>
+      <li data-date="2027-07-02"><span class="nm-date">Jul 2</span><span class="nm-reason">4th of July</span></li>
+      <li data-date="2027-09-03"><span class="nm-date">Sep 3</span><span class="nm-reason">Labor Day</span></li>
+      <li data-date="2027-11-12"><span class="nm-date">Nov 12</span><span class="nm-reason">Veterans Day</span></li>
+      <li data-date="2027-11-26"><span class="nm-date">Nov 26</span><span class="nm-reason">Black Friday</span></li>
+      <li data-date="2027-12-17"><span class="nm-date">Dec 17</span></li>
+      <li data-date="2027-12-24"><span class="nm-date">Dec 24</span><span class="nm-reason">Christmas Eve</span></li>
     </ul>
   </div>
   <div class="meeting-note reveal">
@@ -771,7 +786,7 @@
   <div class="section-label reveal">Every Friday</div>
   <div class="divider reveal reveal-delay-1"></div>
   <h2 class="section-title reveal reveal-delay-1">Broker Tour</h2>
-  <p class="section-sub reveal reveal-delay-2">A separate weekly event — showcase your listings and explore properties across Dublin, Pleasanton & Sunol. No meeting attendance required.</p>
+  <p class="section-sub reveal reveal-delay-2">A separate weekly event: showcase your listings and explore properties across Dublin, Pleasanton & Sunol. No meeting attendance required.</p>
   <div class="broker-two-col">
     <div class="reveal reveal-delay-1">
       <div class="broker-card">
@@ -786,7 +801,7 @@
           <div class="broker-row"><span class="label">How to get on tour</span><span class="value">Add "Tour" to your listing in Paragon</span></div>
         </div>
         <div class="broker-cta">
-          <a href="http://bayeast.org/wp-content/uploads/VREN-Toursheet.pdf" target="_blank" class="btn-primary" style="font-size:0.8rem;padding:11px 22px;display:inline-flex;align-items:center;gap:8px;background:var(--dark);border-color:var(--dark);box-shadow:none;">
+          <a href="http://bayeast.org/wp-content/uploads/VREN-Toursheet.pdf" target="_blank" rel="noopener" class="btn-primary" style="font-size:0.88rem;padding:12px 22px;display:inline-flex;align-items:center;gap:8px;background:var(--dark);border-color:var(--dark);box-shadow:none;">
             <i class="fas fa-file-alt"></i>View tour sheet (login required)
           </a>
         </div>
@@ -796,18 +811,18 @@
       <div class="broker-card" style="overflow:hidden;">
         <div class="broker-card-header">
           <i class="fas fa-star"></i>
-          <div><h3>Super Tour</h3><p>Featured listing spotlight</p></div>
+          <div><h3>SuperTour</h3><p>Featured listing spotlight</p></div>
         </div>
         <div class="super-tour">
           <div class="entry-fee">$50</div>
           <div class="entry-label">Per property submission</div>
-          <p>Submit your listing for Super Tour to receive featured presentation time during the meeting.</p>
+          <p>Submit your listing for SuperTour to receive featured presentation time during the meeting.</p>
           <ul class="tour-steps">
-            <li><i class="fas fa-check"></i>$50 per property — cash or Venmo</li>
-            <li><i class="fas fa-check"></i>Submit by 5 PM Thursday the week of Super Tour</li>
+            <li><i class="fas fa-check"></i>$50 per property, cash or Venmo</li>
+            <li><i class="fas fa-check"></i>Submit by 5 PM Thursday the week of SuperTour</li>
             <li><i class="fas fa-check"></i>Questions? Contact Cherie Mayberry</li>
           </ul>
-          <p class="win-note"><i class="fas fa-gift" style="margin-right:5px;"></i>Attendees can win up to $250 in cash raffles on Super Tour days.</p>
+          <p class="win-note"><i class="fas fa-gift" style="margin-right:5px;"></i>Attendees can win up to $250 in cash raffles on SuperTour days.</p>
         </div>
       </div>
     </div>
@@ -819,88 +834,57 @@
   <div class="section-label reveal" style="color:var(--teal)">Support VREN</div>
   <div class="divider reveal reveal-delay-1"></div>
   <h2 class="section-title light reveal reveal-delay-1">Become a VREN sponsor</h2>
-  <p class="section-sub reveal reveal-delay-2" style="color:rgba(255,255,255,0.5);">Gain exclusive visibility in front of Tri-Valley real estate professionals every week. 2027 rates shown — valid January 1 through December 31, 2027.</p>
+  <p class="section-sub reveal reveal-delay-2" style="color:rgba(255,255,255,0.72);">Put your name in front of Tri-Valley real estate professionals every week. 2027 rates, valid January 1 through December 31, 2027.</p>
 
-  <div class="sponsor-section-label reveal" style="font-size:0.68rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--teal);text-align:center;margin:32px 0 16px;">— Special Sponsorship Options —</div>
-  <div class="sponsor-grid">
-    <div class="sponsor-card reveal reveal-delay-1">
-      <div class="sponsor-badge">Limit 2</div>
-      <h3>Elite Sponsor</h3>
+  <div class="sp-group">
+    <div class="sp-head reveal"><h3>Year-round sponsorships</h3><p>Weekly visibility at every meeting in 2027</p></div>
+    <div class="sp-grid sp-3">
+    <div class="sponsor-card reveal">
+      <h4>Annual Sponsor</h4>
+      <div class="sponsor-price">$200</div>
+      <div class="sponsor-period">per year</div>
+      <ul class="sponsor-benefits">
+        <li><i class="fas fa-check"></i>Name, contact info &amp; company listed on weekly slideshow and printout</li>
+        <li><i class="fas fa-check"></i>20-second infomercial each week at meetings</li>
+        <li><i class="fas fa-check"></i>One 2-minute speaking opportunity about your industry (educational content only)</li>
+        <li><i class="fas fa-check"></i>Display marketing materials on the sponsor table each week</li>
+      </ul>
+      <a class="sp-btn" href="mailto:trinna.sycip@pmpmortgage.com?subject=VREN%202027%20sponsorship%3A%20Annual%20Sponsor">Request this sponsorship</a>
+    </div>
+    <div class="sponsor-card featured reveal">
+      <div class="sponsor-badge">Best value</div>
+      <h4>Annual Sponsor + FastPass</h4>
+      <div class="sponsor-price">$350</div>
+      <div class="sponsor-period">per year</div>
+      <div class="sp-save">Saves $25 compared with buying both separately</div>
+      <ul class="sponsor-benefits">
+        <li><i class="fas fa-check"></i>All Annual Sponsor benefits included</li>
+        <li><i class="fas fa-check"></i>Entrance to every meeting during 2027</li>
+      </ul>
+      <a class="sp-btn" href="mailto:trinna.sycip@pmpmortgage.com?subject=VREN%202027%20sponsorship%3A%20Annual%20Sponsor%20%2B%20FastPass">Request this sponsorship</a>
+    </div>
+    <div class="sponsor-card reveal">
+      <div class="sponsor-badge muted">Limit 2</div>
+      <h4>Elite Sponsor</h4>
       <div class="sponsor-price">$1,000</div>
       <div class="sponsor-period">per year</div>
       <ul class="sponsor-benefits">
-        <li><i class="fas fa-check"></i>Annual sponsor with Fast Pass included</li>
+        <li><i class="fas fa-check"></i>All Annual Sponsor benefits, with FastPass included</li>
         <li><i class="fas fa-check"></i>One 2-minute presentation each month</li>
         <li><i class="fas fa-check"></i>30-second video pinned to our social page for the year</li>
         <li><i class="fas fa-check"></i>Recognition on sponsor slide</li>
         <li><i class="fas fa-check"></i>Marketing materials displayed on tables during your presentation</li>
       </ul>
+      <a class="sp-btn" href="mailto:trinna.sycip@pmpmortgage.com?subject=VREN%202027%20sponsorship%3A%20Elite%20Sponsor">Request this sponsorship</a>
     </div>
-    <div class="sponsor-card reveal reveal-delay-2">
-      <h3>Supplies Sponsor</h3>
-      <div class="sponsor-price">$200</div>
-      <div class="sponsor-period">per quarter</div>
-      <ul class="sponsor-benefits">
-        <li><i class="fas fa-check"></i>One 2-minute presentation during the quarter</li>
-        <li><i class="fas fa-check"></i>Shared sponsor slide</li>
-      </ul>
-    </div>
-    <div class="sponsor-card reveal reveal-delay-3">
-      <h3>Coffee Sponsor</h3>
-      <div class="sponsor-price">$200</div>
-      <div class="sponsor-period">per quarter</div>
-      <ul class="sponsor-benefits">
-        <li><i class="fas fa-check"></i>One 2-minute presentation during the quarter</li>
-        <li><i class="fas fa-check"></i>Shared sponsor slide</li>
-      </ul>
-    </div>
-    <div class="sponsor-card reveal reveal-delay-4">
-      <h3>SuperTour Sponsor</h3>
-      <div class="sponsor-price">$500</div>
-      <div class="sponsor-period">per 6 months</div>
-      <ul class="sponsor-benefits">
-        <li><i class="fas fa-check"></i>One 2-minute presentation each quarter</li>
-        <li><i class="fas fa-check"></i>Dedicated sponsor slide</li>
-        <li><i class="fas fa-check"></i>Logo/photo on Super Tour box</li>
-        <li><i class="fas fa-check"></i>Logo/photo on Super Tour sheet</li>
-        <li><i class="fas fa-check"></i>Draw the Super Tour winner</li>
-      </ul>
     </div>
   </div>
 
-  <div class="sponsor-section-label reveal" style="font-size:0.68rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--teal);text-align:center;margin:36px 0 16px;">— Standard Sponsorship Options —</div>
-  <div class="sponsor-grid">
-    <div class="sponsor-card reveal reveal-delay-1">
-      <h3>Annual Sponsor</h3>
-      <div class="sponsor-price">$200</div>
-      <div class="sponsor-period">per year</div>
-      <ul class="sponsor-benefits">
-        <li><i class="fas fa-check"></i>Name, contact info & company listed on weekly slideshow and printout</li>
-        <li><i class="fas fa-check"></i>20-second infomercial each week at meetings</li>
-        <li><i class="fas fa-check"></i>One 2-minute speaking opportunity about your industry (educational content only)</li>
-        <li><i class="fas fa-check"></i>Display marketing materials on the sponsor table each week</li>
-      </ul>
-    </div>
-    <div class="sponsor-card featured reveal reveal-delay-2">
-      <div class="sponsor-badge">Most popular</div>
-      <h3>Annual Sponsor + FastPass</h3>
-      <div class="sponsor-price">$350</div>
-      <div class="sponsor-period">per year</div>
-      <ul class="sponsor-benefits">
-        <li><i class="fas fa-check"></i>All Annual Sponsor benefits included</li>
-        <li><i class="fas fa-check"></i>Entrance to every meeting during 2027</li>
-      </ul>
-    </div>
-    <div class="sponsor-card reveal reveal-delay-3">
-      <h3>Annual FastPass</h3>
-      <div class="sponsor-price">$175</div>
-      <div class="sponsor-period">per year</div>
-      <ul class="sponsor-benefits">
-        <li><i class="fas fa-check"></i>Entrance to every meeting during 2027</li>
-      </ul>
-    </div>
-    <div class="sponsor-card reveal reveal-delay-4">
-      <h3>Monthly Room Sponsor</h3>
+  <div class="sp-group">
+    <div class="sp-head reveal"><h3>Spotlight sponsorships</h3><p>Shorter commitments with speaking time and featured recognition</p></div>
+    <div class="sp-grid sp-4">
+    <div class="sponsor-card reveal">
+      <h4>Monthly Room Sponsor</h4>
       <div class="sponsor-price">$200</div>
       <div class="sponsor-period">per month</div>
       <ul class="sponsor-benefits">
@@ -909,38 +893,80 @@
         <li><i class="fas fa-check"></i>3-minute speaking during your month of sponsorship</li>
         <li><i class="fas fa-check"></i>Marketing materials on table on day of presentation</li>
       </ul>
+      <a class="sp-btn" href="mailto:trinna.sycip@pmpmortgage.com?subject=VREN%202027%20sponsorship%3A%20Monthly%20Room%20Sponsor">Request this sponsorship</a>
+    </div>
+    <div class="sponsor-card reveal">
+      <h4>Coffee Sponsor</h4>
+      <div class="sponsor-price">$200</div>
+      <div class="sponsor-period">per quarter</div>
+      <ul class="sponsor-benefits">
+        <li><i class="fas fa-check"></i>One 2-minute presentation during the quarter</li>
+        <li><i class="fas fa-check"></i>Shared sponsor slide</li>
+      </ul>
+      <a class="sp-btn" href="mailto:trinna.sycip@pmpmortgage.com?subject=VREN%202027%20sponsorship%3A%20Coffee%20Sponsor">Request this sponsorship</a>
+    </div>
+    <div class="sponsor-card reveal">
+      <h4>Supplies Sponsor</h4>
+      <div class="sponsor-price">$200</div>
+      <div class="sponsor-period">per quarter</div>
+      <ul class="sponsor-benefits">
+        <li><i class="fas fa-check"></i>One 2-minute presentation during the quarter</li>
+        <li><i class="fas fa-check"></i>Shared sponsor slide</li>
+      </ul>
+      <a class="sp-btn" href="mailto:trinna.sycip@pmpmortgage.com?subject=VREN%202027%20sponsorship%3A%20Supplies%20Sponsor">Request this sponsorship</a>
+    </div>
+    <div class="sponsor-card reveal">
+      <h4>SuperTour Sponsor</h4>
+      <div class="sponsor-price">$500</div>
+      <div class="sponsor-period">per 6 months</div>
+      <ul class="sponsor-benefits">
+        <li><i class="fas fa-check"></i>One 2-minute presentation each quarter</li>
+        <li><i class="fas fa-check"></i>Dedicated sponsor slide</li>
+        <li><i class="fas fa-check"></i>Logo/photo on SuperTour box</li>
+        <li><i class="fas fa-check"></i>Logo/photo on SuperTour sheet</li>
+        <li><i class="fas fa-check"></i>Draw the SuperTour winner</li>
+      </ul>
+      <a class="sp-btn" href="mailto:trinna.sycip@pmpmortgage.com?subject=VREN%202027%20sponsorship%3A%20SuperTour%20Sponsor">Request this sponsorship</a>
+    </div>
     </div>
   </div>
-  <div class="sponsor-cta-wrap reveal">
-    <div class="sponsor-contact">
-      <p>To become a sponsor, contact:</p>
+
+  <div class="sponsor-contact reveal">
+    <div>
+      <p>Questions, or ready to sign up? Contact</p>
       <div class="name">Trinna Sycip</div>
-      <p><a href="mailto:trinna.sycip@pmpmortgage.com">trinna.sycip@pmpmortgage.com</a></p>
+      <p>Treasurer and Sponsorships</p>
+    </div>
+    <div class="sc-links">
+      <a href="mailto:trinna.sycip@pmpmortgage.com">trinna.sycip@pmpmortgage.com</a>
+      <a href="tel:5103672079">(510) 367-2079</a>
     </div>
   </div>
   <div class="flyer-note reveal">
     <i class="fas fa-info-circle" style="color:var(--teal);margin-right:6px;"></i>
-    <strong style="color:rgba(255,255,255,0.6);">Flyer policy:</strong> Only monthly or annual sponsors may place marketing materials on sponsor tables. All others may share during the Community Announcements segment and distribute outside after the meeting.
+    <strong style="color:rgba(255,255,255,0.85);">Flyer policy:</strong> Only monthly or annual sponsors may place marketing materials on sponsor tables. All others may share during the Community Announcements segment and distribute outside after the meeting.
   </div>
 </section>
 
 <!-- ANNUAL SPONSORS -->
+<!-- To add a sponsor: copy an annual-card block into the right trade group below, then add 1 to that group's number in the row of links. -->
 <section class="annual-sponsors" id="annual-sponsors">
   <div class="section-label reveal">2026 Sponsors</div>
   <div class="divider reveal reveal-delay-1"></div>
   <h2 class="section-title reveal reveal-delay-1">Thank you to our annual sponsors</h2>
-  <p class="section-sub reveal reveal-delay-2">These professionals invest in the VREN community every year. We're grateful for their continued support.</p>
-  <div class="annual-grid">
-    <div class="annual-card reveal reveal-delay-1">
-      <div class="ac-name">Andriana Mendez</div>
-      <div class="ac-company">Custom Moving Solutions</div>
-      <div class="ac-contact">
-        <a href="tel:9255955759">(925) 595-5759</a>
-        <a href="mailto:info@custom-movers.com">info@custom-movers.com</a>
-      </div>
-      <a class="ac-web-icon" href="https://custom-movers.com" target="_blank" rel="noopener" aria-label="Visit Andriana Mendez's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-2">
+  <p class="section-sub reveal reveal-delay-2">These professionals invest in the VREN community every year. They're grouped by trade so you can find the right contact quickly.</p>
+  <div class="ac-jump reveal" role="navigation" aria-label="Sponsors by trade">
+    <a href="#sp-lending">Lending &amp; mortgage<span>6</span></a>
+    <a href="#sp-inspections">Inspections &amp; disclosures<span>4</span></a>
+    <a href="#sp-warranty">Home warranty &amp; insurance<span>4</span></a>
+    <a href="#sp-agents">Real estate agents<span>4</span></a>
+    <a href="#sp-services">Home &amp; property services<span>5</span></a>
+    <a href="#sp-media">Marketing &amp; media<span>3</span></a>
+  </div>
+<div class="ac-groups">
+  <div class="ac-group" id="sp-lending">
+    <h3 class="ac-cat">Lending &amp; mortgage</h3>
+      <div class="annual-card">
       <div class="ac-name">Anna Ruotolo</div>
       <div class="ac-company">Synergy One Lending</div>
       <div class="ac-contact">
@@ -948,17 +974,8 @@
         <a href="mailto:aruotolo@s1l.com">aruotolo@s1l.com</a>
       </div>
       <a class="ac-web-icon" href="https://s1l.com/loanofficer/anna-ruotolo/" target="_blank" rel="noopener" aria-label="Visit Anna Ruotolo's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-3">
-      <div class="ac-name">Annette Khaliq</div>
-      <div class="ac-company">JCP-LGS Natural Hazard Disclosures</div>
-      <div class="ac-contact">
-        <a href="tel:9259801191">(925) 980-1191</a>
-        <a href="mailto:ankhaliq@firstam.com">ankhaliq@firstam.com</a>
       </div>
-      <a class="ac-web-icon" href="https://orderform.disclosures.com" target="_blank" rel="noopener" aria-label="Visit Annette Khaliq's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-4">
+      <div class="annual-card">
       <div class="ac-name">Annie Chang</div>
       <div class="ac-company">C2 Financial Corporation</div>
       <div class="ac-contact">
@@ -966,34 +983,8 @@
         <a href="mailto:annie@changteam.com">annie@changteam.com</a>
       </div>
       <a class="ac-web-icon" href="https://changteam.com" target="_blank" rel="noopener" aria-label="Visit Annie Chang's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-1">
-      <div class="ac-name">Bob Freedman</div>
-      <div class="ac-company">Crawlspace Clean</div>
-      <div class="ac-contact">
-        <a href="tel:5106737462">(510) 673-7462</a>
-        <a href="mailto:crawlspaceclean@gmail.com">crawlspaceclean@gmail.com</a>
       </div>
-    </div>
-    <div class="annual-card reveal reveal-delay-2">
-      <div class="ac-name">Carla Winter</div>
-      <div class="ac-company">ReMax Accord</div>
-      <div class="ac-contact">
-        <a href="tel:9252001060">(925) 200-1060</a>
-        <a href="mailto:carla@carlawinter.com">carla@carlawinter.com</a>
-      </div>
-      <a class="ac-web-icon" href="https://www.carlawinter.com" target="_blank" rel="noopener" aria-label="Visit Carla Winter's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-3">
-      <div class="ac-name">Chris Winston</div>
-      <div class="ac-company">Renovation Sells</div>
-      <div class="ac-contact">
-        <a href="tel:5102204942">(510) 220-4942</a>
-        <a href="mailto:cwinston@renovationsells.com">cwinston@renovationsells.com</a>
-      </div>
-      <a class="ac-web-icon" href="https://renovationsells.com/location/east-bay/" target="_blank" rel="noopener" aria-label="Visit Chris Winston's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-4">
+      <div class="annual-card">
       <div class="ac-name">Claudia Kim</div>
       <div class="ac-company">American Senior Lending</div>
       <div class="ac-contact">
@@ -1001,26 +992,8 @@
         <a href="mailto:ckim@hightechlending.com">ckim@hightechlending.com</a>
       </div>
       <a class="ac-web-icon" href="https://hightechlending.com" target="_blank" rel="noopener" aria-label="Visit Claudia Kim's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-1">
-      <div class="ac-name">Dalia Sabella</div>
-      <div class="ac-company">Specialty Inspections</div>
-      <div class="ac-contact">
-        <a href="tel:9252499611">(925) 249-9611</a>
-        <a href="mailto:contactus@specialtyteam.com">contactus@specialtyteam.com</a>
       </div>
-      <a class="ac-web-icon" href="https://www.specialtyteam.com" target="_blank" rel="noopener" aria-label="Visit Dalia Sabella's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-2">
-      <div class="ac-name">Dan Otts</div>
-      <div class="ac-company">Vigilant Inspection</div>
-      <div class="ac-contact">
-        <a href="tel:9253965979">(925) 396-5979</a>
-        <a href="mailto:dan@vigilantinspection.com">dan@vigilantinspection.com</a>
-      </div>
-      <a class="ac-web-icon" href="https://www.vigilantinspection.com" target="_blank" rel="noopener" aria-label="Visit Dan Otts's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-3">
+      <div class="annual-card">
       <div class="ac-name">Dean Simpson</div>
       <div class="ac-company">iServe Residential Lending</div>
       <div class="ac-contact">
@@ -1028,17 +1001,8 @@
         <a href="mailto:dsimpson@iservelending.com">dsimpson@iservelending.com</a>
       </div>
       <a class="ac-web-icon" href="https://www.iservesandiego.com/deansimpson" target="_blank" rel="noopener" aria-label="Visit Dean Simpson's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-4">
-      <div class="ac-name">Eileen Manger</div>
-      <div class="ac-company">Compass</div>
-      <div class="ac-contact">
-        <a href="tel:9256991274">(925) 699-1274</a>
-        <a href="mailto:eileen.manger@compass.com">eileen.manger@compass.com</a>
       </div>
-      <a class="ac-web-icon" href="https://www.compass.com/agents/eileen-manger/" target="_blank" rel="noopener" aria-label="Visit Eileen Manger's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-1">
+      <div class="annual-card">
       <div class="ac-name">Erica Badger</div>
       <div class="ac-company">Patelco Credit Union</div>
       <div class="ac-contact">
@@ -1046,44 +1010,8 @@
         <a href="mailto:erica.badger@yahoo.com">erica.badger@yahoo.com</a>
       </div>
       <a class="ac-web-icon" href="https://www.patelco.org/credit-cards-and-loans/home-loans/mortgage-consultants" target="_blank" rel="noopener" aria-label="Visit Erica Badger's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-2">
-      <div class="ac-name">Erica Starkey</div>
-      <div class="ac-company">JPAR Iron Horse Real Estate</div>
-      <div class="ac-contact">
-        <a href="tel:9259891613">(925) 989-1613</a>
-        <a href="mailto:erica.starkey@jparironhorse.com">erica.starkey@jparironhorse.com</a>
       </div>
-      <a class="ac-web-icon" href="https://ericastarkey.jpar.com" target="_blank" rel="noopener" aria-label="Visit Erica Starkey's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-4">
-      <div class="ac-name">Henem</div>
-      <div class="ac-company">Heorume Inc.</div>
-      <div class="ac-contact">
-        <a href="tel:5102775657">(510) 277-5657</a>
-        <a href="mailto:info@heorume.media">info@heorume.media</a>
-      </div>
-      <a class="ac-web-icon" href="https://heorume.media" target="_blank" rel="noopener" aria-label="Visit Henem's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-1">
-      <div class="ac-name">Jorge Duran</div>
-      <div class="ac-company">Jox Media</div>
-      <div class="ac-contact">
-        <a href="tel:5107660569">(510) 766-0569</a>
-        <a href="mailto:info@joxinc.com">info@joxinc.com</a>
-      </div>
-      <a class="ac-web-icon" href="https://www.joxinc.com" target="_blank" rel="noopener" aria-label="Visit Jorge Duran's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-4">
-      <div class="ac-name">Josh Dye</div>
-      <div class="ac-company">Josh Dye Photography</div>
-      <div class="ac-contact">
-        <a href="tel:5103817031">(510) 381-7031</a>
-        <a href="mailto:jdyephotography@gmail.com">jdyephotography@gmail.com</a>
-      </div>
-      <a class="ac-web-icon" href="https://www.joshdyephotography.com" target="_blank" rel="noopener" aria-label="Visit Josh Dye's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-1">
+      <div class="annual-card">
       <div class="ac-name">Justin Castro</div>
       <div class="ac-company">Diversified Mortgage Group</div>
       <div class="ac-contact">
@@ -1091,44 +1019,38 @@
         <a href="mailto:justin@divmg.com">justin@divmg.com</a>
       </div>
       <a class="ac-web-icon" href="https://www.divmg.com/mysite/justin-castro" target="_blank" rel="noopener" aria-label="Visit Justin Castro's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-2">
-      <div class="ac-name">Kristy Heyne</div>
-      <div class="ac-company">Fidelity National Home Warranty</div>
-      <div class="ac-contact">
-        <a href="tel:9253211253">(925) 321-1253</a>
-        <a href="mailto:kristy.heyne@fnf.com">kristy.heyne@fnf.com</a>
       </div>
-      <a class="ac-web-icon" href="https://www.homewarranty.com" target="_blank" rel="noopener" aria-label="Visit Kristy Heyne's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-3">
-      <div class="ac-name">Liz Saucedo</div>
-      <div class="ac-company">First American Home Warranty</div>
+  </div>
+  <div class="ac-group" id="sp-inspections">
+    <h3 class="ac-cat">Inspections &amp; disclosures</h3>
+      <div class="annual-card">
+      <div class="ac-name">Annette Khaliq</div>
+      <div class="ac-company">JCP-LGS Natural Hazard Disclosures</div>
       <div class="ac-contact">
-        <a href="tel:9254991266">(925) 499-1266</a>
-        <a href="mailto:lsaucedo@firstam.com">lsaucedo@firstam.com</a>
+        <a href="tel:9259801191">(925) 980-1191</a>
+        <a href="mailto:ankhaliq@firstam.com">ankhaliq@firstam.com</a>
       </div>
-      <a class="ac-web-icon" href="https://homewarranty.firstam.com" target="_blank" rel="noopener" aria-label="Visit Liz Saucedo's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-4">
-      <div class="ac-name">Louis Heystek</div>
-      <div class="ac-company">Compass</div>
+      <a class="ac-web-icon" href="https://orderform.disclosures.com" target="_blank" rel="noopener" aria-label="Visit Annette Khaliq's website"><i class="fa-solid fa-globe"></i></a>
+      </div>
+      <div class="annual-card">
+      <div class="ac-name">Dalia Sabella</div>
+      <div class="ac-company">Specialty Inspections</div>
       <div class="ac-contact">
-        <a href="tel:5109285501">(510) 928-5501</a>
-        <a href="mailto:louis.heystek@eastbayrealtor.com">louis.heystek@eastbayrealtor.com</a>
+        <a href="tel:9252499611">(925) 249-9611</a>
+        <a href="mailto:contactus@specialtyteam.com">contactus@specialtyteam.com</a>
       </div>
-      <a class="ac-web-icon" href="https://www.compass.com/agents/louis-heystek/" target="_blank" rel="noopener" aria-label="Visit Louis Heystek's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-1">
-      <div class="ac-name">May Chua</div>
-      <div class="ac-company">Patrick Chua Insurance Agency</div>
+      <a class="ac-web-icon" href="https://www.specialtyteam.com" target="_blank" rel="noopener" aria-label="Visit Dalia Sabella's website"><i class="fa-solid fa-globe"></i></a>
+      </div>
+      <div class="annual-card">
+      <div class="ac-name">Dan Otts</div>
+      <div class="ac-company">Vigilant Inspection</div>
       <div class="ac-contact">
-        <a href="tel:6502496999">(650) 249-6999</a>
-        <a href="mailto:may.pchua@farmersagency.com">may.pchua@farmersagency.com</a>
+        <a href="tel:9253965979">(925) 396-5979</a>
+        <a href="mailto:dan@vigilantinspection.com">dan@vigilantinspection.com</a>
       </div>
-      <a class="ac-web-icon" href="https://agents.farmers.com/ca/san-mateo/patrick-chua/" target="_blank" rel="noopener" aria-label="Visit May Chua's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-2">
+      <a class="ac-web-icon" href="https://www.vigilantinspection.com" target="_blank" rel="noopener" aria-label="Visit Dan Otts's website"><i class="fa-solid fa-globe"></i></a>
+      </div>
+      <div class="annual-card">
       <div class="ac-name">Melina Hollar</div>
       <div class="ac-company">DB Standard Home Inspection</div>
       <div class="ac-contact">
@@ -1136,26 +1058,38 @@
         <a href="mailto:dbstandardoffice@gmail.com">dbstandardoffice@gmail.com</a>
       </div>
       <a class="ac-web-icon" href="https://www.homegauge.com/shgi/dbehiel/" target="_blank" rel="noopener" aria-label="Visit Melina Hollar's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-3">
-      <div class="ac-name">Russ Cowley</div>
-      <div class="ac-company">Advantage Property Management</div>
-      <div class="ac-contact">
-        <a href="tel:9252739865">(925) 273-9865</a>
-        <a href="mailto:russ@advantagepms.com">russ@advantagepms.com</a>
       </div>
-      <a class="ac-web-icon" href="https://www.propertymanagementpleasanton.com" target="_blank" rel="noopener" aria-label="Visit Russ Cowley's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-4">
-      <div class="ac-name">Stephen Richardson</div>
-      <div class="ac-company">Powur, PBC</div>
+  </div>
+  <div class="ac-group" id="sp-warranty">
+    <h3 class="ac-cat">Home warranty &amp; insurance</h3>
+      <div class="annual-card">
+      <div class="ac-name">Kristy Heyne</div>
+      <div class="ac-company">Fidelity National Home Warranty</div>
       <div class="ac-contact">
-        <a href="tel:9259229000">(925) 922-9000</a>
-        <a href="mailto:ceo@stephenvrichardson.com">ceo@stephenvrichardson.com</a>
+        <a href="tel:9253211253">(925) 321-1253</a>
+        <a href="mailto:kristy.heyne@fnf.com">kristy.heyne@fnf.com</a>
       </div>
-      <a class="ac-web-icon" href="https://stephenvrichardson.com" target="_blank" rel="noopener" aria-label="Visit Stephen Richardson's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
-    <div class="annual-card reveal reveal-delay-1">
+      <a class="ac-web-icon" href="https://www.homewarranty.com" target="_blank" rel="noopener" aria-label="Visit Kristy Heyne's website"><i class="fa-solid fa-globe"></i></a>
+      </div>
+      <div class="annual-card">
+      <div class="ac-name">Liz Saucedo</div>
+      <div class="ac-company">First American Home Warranty</div>
+      <div class="ac-contact">
+        <a href="tel:9254991266">(925) 499-1266</a>
+        <a href="mailto:lsaucedo@firstam.com">lsaucedo@firstam.com</a>
+      </div>
+      <a class="ac-web-icon" href="https://homewarranty.firstam.com" target="_blank" rel="noopener" aria-label="Visit Liz Saucedo's website"><i class="fa-solid fa-globe"></i></a>
+      </div>
+      <div class="annual-card">
+      <div class="ac-name">May Chua</div>
+      <div class="ac-company">Patrick Chua Insurance Agency</div>
+      <div class="ac-contact">
+        <a href="tel:6502496999">(650) 249-6999</a>
+        <a href="mailto:may.pchua@farmersagency.com">may.pchua@farmersagency.com</a>
+      </div>
+      <a class="ac-web-icon" href="https://agents.farmers.com/ca/san-mateo/patrick-chua/" target="_blank" rel="noopener" aria-label="Visit May Chua's website"><i class="fa-solid fa-globe"></i></a>
+      </div>
+      <div class="annual-card">
       <div class="ac-name">Zulien Morales</div>
       <div class="ac-company">State Farm</div>
       <div class="ac-contact">
@@ -1163,35 +1097,124 @@
         <a href="mailto:zulien@zulienmorales.com">zulien@zulienmorales.com</a>
       </div>
       <a class="ac-web-icon" href="https://zulienmorales.com" target="_blank" rel="noopener" aria-label="Visit Zulien Morales's website"><i class="fa-solid fa-globe"></i></a>
-    </div>
+      </div>
   </div>
-</section>
-
-<!-- SIDETRACK -->
-<section class="sidetrack" id="sidetrack">
-  <div class="sidetrack-inner">
-    <div class="sidetrack-img-wrap reveal">
-      <img src="images/sidetrack.jpg" alt="Sidetrack Bar + Grill exterior in Downtown Pleasanton" />
-    </div>
-    <div class="sidetrack-text">
-      <div class="section-label reveal" style="text-align:left;margin-bottom:8px;">Our meeting venue</div>
-      <h2 class="reveal reveal-delay-1">Sidetrack Bar + Grill</h2>
-      <span class="tagline reveal reveal-delay-1">"Get SideTrack'd!"</span>
-      <p class="reveal reveal-delay-2">Nestled in the heart of Downtown Pleasanton, Sidetrack Bar + Grill is the perfect home for VREN's Friday morning meetings. With a welcoming atmosphere, great food, and two large covered dog-friendly patios, it's a community gathering place we're proud to call ours.</p>
-      <p class="reveal reveal-delay-2">Enjoy a breakfast burrito or fresh pastries with your coffee while you connect with fellow Tri-Valley real estate professionals.</p>
-      <div class="sidetrack-info reveal reveal-delay-3">
-        <div class="sidetrack-info-row"><i class="fas fa-map-marker-alt"></i><span>30 W Angela St, Pleasanton, CA 94566</span></div>
-        <div class="sidetrack-info-row"><i class="fas fa-phone"></i><a href="tel:9253996789" style="color:var(--teal);text-decoration:none;">(925) 399-6789</a></div>
-        <div class="sidetrack-info-row"><i class="fas fa-utensils"></i><span>Burgers · sandwiches · salads · weekly BBQ specials</span></div>
-        <div class="sidetrack-info-row"><i class="fas fa-paw"></i><span>Dog-friendly covered heated patios</span></div>
-        <div class="sidetrack-info-row"><i class="fas fa-glass-cheers"></i><span>Weekend brunch · music bingo · special events</span></div>
+  <div class="ac-group" id="sp-agents">
+    <h3 class="ac-cat">Real estate agents</h3>
+      <div class="annual-card">
+      <div class="ac-name">Carla Winter</div>
+      <div class="ac-company">ReMax Accord</div>
+      <div class="ac-contact">
+        <a href="tel:9252001060">(925) 200-1060</a>
+        <a href="mailto:carla@carlawinter.com">carla@carlawinter.com</a>
       </div>
-      <div class="sidetrack-socials reveal reveal-delay-4">
-        <a href="https://www.sidetrackeats.com" target="_blank" class="social-btn web"><i class="fas fa-globe"></i>Website</a>
-        <a href="https://www.facebook.com/sidetrack/" target="_blank" class="social-btn fb"><i class="fab fa-facebook-f"></i>Facebook</a>
-        <a href="https://www.instagram.com/sidetrackeats" target="_blank" class="social-btn ig"><i class="fab fa-instagram"></i>Instagram</a>
+      <a class="ac-web-icon" href="https://www.carlawinter.com" target="_blank" rel="noopener" aria-label="Visit Carla Winter's website"><i class="fa-solid fa-globe"></i></a>
       </div>
-    </div>
+      <div class="annual-card">
+      <div class="ac-name">Eileen Manger</div>
+      <div class="ac-company">Compass</div>
+      <div class="ac-contact">
+        <a href="tel:9256991274">(925) 699-1274</a>
+        <a href="mailto:eileen.manger@compass.com">eileen.manger@compass.com</a>
+      </div>
+      <a class="ac-web-icon" href="https://www.compass.com/agents/eileen-manger/" target="_blank" rel="noopener" aria-label="Visit Eileen Manger's website"><i class="fa-solid fa-globe"></i></a>
+      </div>
+      <div class="annual-card">
+      <div class="ac-name">Erica Starkey</div>
+      <div class="ac-company">JPAR Iron Horse Real Estate</div>
+      <div class="ac-contact">
+        <a href="tel:9259891613">(925) 989-1613</a>
+        <a href="mailto:erica.starkey@jparironhorse.com">erica.starkey@jparironhorse.com</a>
+      </div>
+      <a class="ac-web-icon" href="https://ericastarkey.jpar.com" target="_blank" rel="noopener" aria-label="Visit Erica Starkey's website"><i class="fa-solid fa-globe"></i></a>
+      </div>
+      <div class="annual-card">
+      <div class="ac-name">Louis Heystek</div>
+      <div class="ac-company">Compass</div>
+      <div class="ac-contact">
+        <a href="tel:5109285501">(510) 928-5501</a>
+        <a href="mailto:louis.heystek@eastbayrealtor.com">louis.heystek@eastbayrealtor.com</a>
+      </div>
+      <a class="ac-web-icon" href="https://www.compass.com/agents/louis-heystek/" target="_blank" rel="noopener" aria-label="Visit Louis Heystek's website"><i class="fa-solid fa-globe"></i></a>
+      </div>
+  </div>
+  <div class="ac-group" id="sp-services">
+    <h3 class="ac-cat">Home &amp; property services</h3>
+      <div class="annual-card">
+      <div class="ac-name">Andriana Mendez</div>
+      <div class="ac-company">Custom Moving Solutions</div>
+      <div class="ac-contact">
+        <a href="tel:9255955759">(925) 595-5759</a>
+        <a href="mailto:info@custom-movers.com">info@custom-movers.com</a>
+      </div>
+      <a class="ac-web-icon" href="https://custom-movers.com" target="_blank" rel="noopener" aria-label="Visit Andriana Mendez's website"><i class="fa-solid fa-globe"></i></a>
+      </div>
+      <div class="annual-card">
+      <div class="ac-name">Bob Freedman</div>
+      <div class="ac-company">Crawlspace Clean</div>
+      <div class="ac-contact">
+        <a href="tel:5106737462">(510) 673-7462</a>
+        <a href="mailto:crawlspaceclean@gmail.com">crawlspaceclean@gmail.com</a>
+      </div>
+      </div>
+      <div class="annual-card">
+      <div class="ac-name">Chris Winston</div>
+      <div class="ac-company">Renovation Sells</div>
+      <div class="ac-contact">
+        <a href="tel:5102204942">(510) 220-4942</a>
+        <a href="mailto:cwinston@renovationsells.com">cwinston@renovationsells.com</a>
+      </div>
+      <a class="ac-web-icon" href="https://renovationsells.com/location/east-bay/" target="_blank" rel="noopener" aria-label="Visit Chris Winston's website"><i class="fa-solid fa-globe"></i></a>
+      </div>
+      <div class="annual-card">
+      <div class="ac-name">Russ Cowley</div>
+      <div class="ac-company">Advantage Property Management</div>
+      <div class="ac-contact">
+        <a href="tel:9252739865">(925) 273-9865</a>
+        <a href="mailto:russ@advantagepms.com">russ@advantagepms.com</a>
+      </div>
+      <a class="ac-web-icon" href="https://www.propertymanagementpleasanton.com" target="_blank" rel="noopener" aria-label="Visit Russ Cowley's website"><i class="fa-solid fa-globe"></i></a>
+      </div>
+      <div class="annual-card">
+      <div class="ac-name">Stephen Richardson</div>
+      <div class="ac-company">Powur, PBC</div>
+      <div class="ac-contact">
+        <a href="tel:9259229000">(925) 922-9000</a>
+        <a href="mailto:ceo@stephenvrichardson.com">ceo@stephenvrichardson.com</a>
+      </div>
+      <a class="ac-web-icon" href="https://stephenvrichardson.com" target="_blank" rel="noopener" aria-label="Visit Stephen Richardson's website"><i class="fa-solid fa-globe"></i></a>
+      </div>
+  </div>
+  <div class="ac-group" id="sp-media">
+    <h3 class="ac-cat">Marketing &amp; media</h3>
+      <div class="annual-card">
+      <div class="ac-name">Henem</div>
+      <div class="ac-company">Heorume Inc.</div>
+      <div class="ac-contact">
+        <a href="tel:5102775657">(510) 277-5657</a>
+        <a href="mailto:info@heorume.media">info@heorume.media</a>
+      </div>
+      <a class="ac-web-icon" href="https://heorume.media" target="_blank" rel="noopener" aria-label="Visit Henem's website"><i class="fa-solid fa-globe"></i></a>
+      </div>
+      <div class="annual-card">
+      <div class="ac-name">Jorge Duran</div>
+      <div class="ac-company">Jox Media</div>
+      <div class="ac-contact">
+        <a href="tel:5107660569">(510) 766-0569</a>
+        <a href="mailto:info@joxinc.com">info@joxinc.com</a>
+      </div>
+      <a class="ac-web-icon" href="https://www.joxinc.com" target="_blank" rel="noopener" aria-label="Visit Jorge Duran's website"><i class="fa-solid fa-globe"></i></a>
+      </div>
+      <div class="annual-card">
+      <div class="ac-name">Josh Dye</div>
+      <div class="ac-company">Josh Dye Photography</div>
+      <div class="ac-contact">
+        <a href="tel:5103817031">(510) 381-7031</a>
+        <a href="mailto:jdyephotography@gmail.com">jdyephotography@gmail.com</a>
+      </div>
+      <a class="ac-web-icon" href="https://www.joshdyephotography.com" target="_blank" rel="noopener" aria-label="Visit Josh Dye's website"><i class="fa-solid fa-globe"></i></a>
+      </div>
+  </div>
   </div>
 </section>
 
@@ -1200,7 +1223,7 @@
   <div class="section-label reveal" style="color:var(--teal)">Our team</div>
   <div class="divider reveal reveal-delay-1"></div>
   <h2 class="section-title light reveal reveal-delay-1">VREN Committee</h2>
-  <p class="section-sub reveal reveal-delay-2" style="color:rgba(255,255,255,0.5);">Our volunteer committee keeps VREN running smoothly. Interested in joining? Contact Cherie Mayberry, current chair — we have plenty of room!</p>
+  <p class="section-sub reveal reveal-delay-2" style="color:rgba(255,255,255,0.72);">Our volunteer committee keeps VREN running smoothly. Interested in joining? Contact Cherie Mayberry, current chair. We have plenty of room!</p>
   <div class="committee-grid">
     <div class="committee-card reveal reveal-delay-1">
       <div class="committee-avatar">CM</div>
@@ -1237,16 +1260,11 @@
       <a href="tel:9254258929">(925) 425-8929</a>
       <a href="mailto:sam@samyusufi.com">sam@samyusufi.com</a>
       <a href="https://samyusufi.com" target="_blank" rel="noopener">samyusufi.com</a>
-      <div class="committee-social">
-        <a href="https://www.instagram.com/samyusufi7" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-        <a href="https://www.facebook.com/sam.yusufi.7/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-        <a href="https://www.linkedin.com/in/yusufi/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-      </div>
     </div>
     <div class="committee-card reveal reveal-delay-2">
       <div class="committee-avatar">AM</div>
       <h3>Andriana Mendez</h3>
-      <div class="role">Sponsorships</div>
+      <div class="role">Committee Member</div>
       <div class="company">Custom Moving Solutions</div>
       <a href="tel:9255955759">(925) 595-5759</a>
       <a href="mailto:info@custom-movers.com">info@custom-movers.com</a>
@@ -1291,59 +1309,57 @@
   </div>
 </section>
 
-<!-- VREN SOCIAL -->
-<section class="vren-social" id="social">
-  <div class="section-label reveal">Stay connected</div>
+<!-- VISIT & CONTACT (venue and contact combined) -->
+<section class="visit" id="contact">
+  <div class="section-label reveal">Visit &amp; contact</div>
   <div class="divider reveal reveal-delay-1"></div>
-  <h2 class="section-title reveal reveal-delay-1">Follow VREN</h2>
-  <p class="section-sub reveal reveal-delay-2">Stay up to date on meetings, listings, events, and community news.</p>
-  <div class="vren-social-inner">
-    <div class="social-card fb-card reveal reveal-delay-1">
-      <i class="fab fa-facebook"></i>
-      <h3>VREN on Facebook</h3>
-      <p>Meeting updates, announcements, and community highlights</p>
-      <a href="https://www.facebook.com/MyVREN" target="_blank"><i class="fab fa-facebook-f" style="margin-right:6px;"></i>Follow on Facebook</a>
-    </div>
-    <div class="social-card ig-card reveal reveal-delay-2">
-      <i class="fab fa-instagram"></i>
-      <h3>VREN on Instagram</h3>
-      <p>@valleyrealestatenetworking — photos, events, and more</p>
-      <a href="https://www.instagram.com/valleyrealestatenetworking/" target="_blank"><i class="fab fa-instagram" style="margin-right:6px;"></i>Follow on Instagram</a>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="contact" id="contact">
-  <div class="section-label reveal" style="color:var(--teal)">Get in touch</div>
-  <div class="divider reveal reveal-delay-1"></div>
-  <h2 class="section-title light reveal reveal-delay-1">Contact & location</h2>
-  <p class="section-sub reveal reveal-delay-2" style="color:rgba(255,255,255,0.5);">Questions about attending, sponsoring, or getting on the tour sheet? We'd love to hear from you.</p>
-  <div class="contact-inner">
-    <div>
-      <div class="contact-info-item reveal reveal-delay-1">
-        <div class="ci-icon"><i class="fas fa-envelope"></i></div>
-        <div class="ci-text"><h4>Main contact</h4><a href="mailto:vren.sponsorship@gmail.com">vren.sponsorship@gmail.com</a></div>
+  <h2 class="section-title reveal reveal-delay-1">Where we meet</h2>
+  <p class="section-sub reveal reveal-delay-2">Questions about attending, sponsoring, or getting on the tour sheet? Here's who to reach.</p>
+  <div class="visit-grid">
+    <div class="visit-venue reveal" id="sidetrack">
+      <div class="sidetrack-img-wrap">
+        <img src="images/sidetrack.jpg" alt="Sidetrack Bar + Grill exterior in Downtown Pleasanton" loading="lazy" />
       </div>
-      <div class="contact-info-item reveal reveal-delay-2">
-        <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
-        <div class="ci-text"><h4>Meeting location</h4><p>Sidetrack Bar & Grill<br>30 W Angela St, Pleasanton, CA 94566</p></div>
+      <h3>Sidetrack Bar + Grill</h3>
+      <span class="tagline">"Get SideTrack'd!"</span>
+      <p>Nestled in the heart of Downtown Pleasanton, Sidetrack Bar + Grill is VREN's home for Friday morning meetings, with a welcoming atmosphere, great food, and two large covered, dog-friendly patios.</p>
+      <div class="sidetrack-info">
+        <div class="sidetrack-info-row"><i class="fas fa-map-marker-alt"></i><span>30 W Angela St, Pleasanton, CA 94566 · <a href="https://www.google.com/maps/search/?api=1&query=Sidetrack+Bar+%26+Grill+30+W+Angela+St+Pleasanton+CA+94566" target="_blank" rel="noopener">Directions</a></span></div>
+        <div class="sidetrack-info-row"><i class="fas fa-phone"></i><a href="tel:9253996789">(925) 399-6789</a></div>
+        <div class="sidetrack-info-row"><i class="fas fa-utensils"></i><span>Burgers, sandwiches, salads, and weekly BBQ specials</span></div>
       </div>
-      <div class="contact-info-item reveal reveal-delay-3">
-        <div class="ci-icon"><i class="fas fa-calendar-alt"></i></div>
-        <div class="ci-text"><h4>Meeting schedule</h4><p>Select Friday mornings · 9 AM – 10 AM<br>Doors open 8:30 AM</p></div>
+      <div class="venue-links">
+        <a href="https://www.sidetrackeats.com" target="_blank" rel="noopener"><i class="fas fa-globe"></i>Sidetrack website</a>
+        <a href="https://www.facebook.com/sidetrack/" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i>Facebook</a>
+        <a href="https://www.instagram.com/sidetrackeats" target="_blank" rel="noopener"><i class="fab fa-instagram"></i>Instagram</a>
       </div>
     </div>
-    <div class="reveal reveal-delay-2">
-      <div class="map-embed">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3156.9!2d-121.8746!3d37.6586!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fe02e5b2e9b9f%3A0x1!2sSidetrack+Bar+%26+Grill%2C+30+W+Angela+St%2C+Pleasanton%2C+CA+94566!5e0!3m2!1sen!2sus!4v1" allowfullscreen="" loading="lazy"></iframe>
-      </div>
-      <div class="social-contact-box reveal reveal-delay-3">
-        <p><i class="fas fa-share-alt" style="color:var(--teal);margin-right:8px;"></i>Follow VREN on social media</p>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;">
-          <a href="https://www.facebook.com/MyVREN" target="_blank" class="social-btn fb"><i class="fab fa-facebook-f"></i>Facebook</a>
-          <a href="https://www.instagram.com/valleyrealestatenetworking/" target="_blank" class="social-btn ig"><i class="fab fa-instagram"></i>Instagram</a>
+    <div class="reveal reveal-delay-1">
+      <div class="contact-list">
+        <div class="contact-info-item">
+          <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+          <div class="ci-text"><h4>General questions</h4><a href="mailto:vren.sponsorship@gmail.com">vren.sponsorship@gmail.com</a></div>
         </div>
+        <div class="contact-info-item">
+          <div class="ci-icon"><i class="fas fa-handshake"></i></div>
+          <div class="ci-text"><h4>Sponsorships &amp; FastPass</h4><p>Trinna Sycip</p><a href="mailto:trinna.sycip@pmpmortgage.com">trinna.sycip@pmpmortgage.com</a><br><a href="tel:5103672079">(510) 367-2079</a></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ci-icon"><i class="fas fa-star"></i></div>
+          <div class="ci-text"><h4>SuperTour &amp; joining the committee</h4><p>Cherie Mayberry, 2026 Chair</p><a href="mailto:cherie@bluedinvest.com">cherie@bluedinvest.com</a><br><a href="tel:5103004085">(510) 300-4085</a></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ci-icon"><i class="fas fa-calendar-alt"></i></div>
+          <div class="ci-text"><h4>Meeting schedule</h4><p>Most Friday mornings, 9 to 10 AM<br>Doors open 8:30 AM</p></div>
+        </div>
+      </div>
+      <div class="map-embed">
+        <iframe title="Map to Sidetrack Bar &amp; Grill" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3156.9!2d-121.8746!3d37.6586!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fe02e5b2e9b9f%3A0x1!2sSidetrack+Bar+%26+Grill%2C+30+W+Angela+St%2C+Pleasanton%2C+CA+94566!5e0!3m2!1sen!2sus!4v1" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+      <div class="follow-row">
+        <span>Follow VREN</span>
+        <a href="https://www.facebook.com/MyVREN" target="_blank" rel="noopener" class="social-btn fb"><i class="fab fa-facebook-f"></i>Facebook</a>
+        <a href="https://www.instagram.com/valleyrealestatenetworking/" target="_blank" rel="noopener" class="social-btn ig"><i class="fab fa-instagram"></i>Instagram</a>
       </div>
     </div>
   </div>
@@ -1352,18 +1368,19 @@
 <!-- NONPROFIT -->
 <section class="nonprofit-sponsor" id="nonprofit">
   <div class="nonprofit-inner">
-    <p class="label reveal">Proudly supported by</p>
-    <a href="https://tvnpa.org" target="_blank" rel="noopener"><img src="images/tvna-logo.png" alt="Tri-Valley Nonprofit Alliance logo" class="reveal reveal-delay-1" /></a>
-    <p class="desc reveal reveal-delay-2">VREN is proudly sponsored by the <strong>Tri-Valley Nonprofit Alliance</strong> — supporting community, connection, and collaboration across the Pleasanton, Dublin, and Sunol areas.</p>
+    <a href="https://tvnpa.org" target="_blank" rel="noopener"><img src="images/tvna-logo.png" alt="Tri-Valley Nonprofit Alliance logo" /></a>
+    <p>VREN is proudly sponsored by the <strong>Tri-Valley Nonprofit Alliance</strong>, supporting community, connection, and collaboration across Pleasanton, Dublin, and Sunol.</p>
   </div>
 </section>
+
+</main>
 
 <!-- FOOTER -->
 <footer>
   <div class="footer-top">
     <div class="footer-brand">
       <img src="images/vren-logo.png" alt="VREN" />
-      <p>Valley Real Estate Network — the Tri-Valley's weekly real estate marketing meeting, connecting Pleasanton, Dublin, and Sunol professionals.</p>
+      <p>Valley Real Estate Network: the Tri-Valley's weekly real estate marketing meeting, connecting Pleasanton, Dublin, and Sunol professionals.</p>
     </div>
     <div class="footer-col">
       <h4>Navigation</h4>
@@ -1372,36 +1389,32 @@
         <li><a href="#meeting">Meeting details</a></li>
         <li><a href="#broker-tour">Broker Tour</a></li>
         <li><a href="#sponsor">Sponsorship</a></li>
-        <li><a href="#sidetrack">The venue</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#annual-sponsors">Our sponsors</a></li>
+        <li><a href="#contact">Visit &amp; contact</a></li>
       </ul>
     </div>
     <div class="footer-col">
       <h4>Resources</h4>
       <ul>
-        <li><a href="http://bayeast.org/wp-content/uploads/VREN-Toursheet.pdf" target="_blank">Tour sheet (login required)</a></li>
-        <li><a href="https://bayeast.org/vren/" target="_blank">Bay East VREN page</a></li>
-        <li><a href="https://www.sidetrackeats.com" target="_blank">Sidetrack Bar & Grill</a></li>
+        <li><a href="http://bayeast.org/wp-content/uploads/VREN-Toursheet.pdf" target="_blank" rel="noopener">Tour sheet (login required)</a></li>
+        <li><a href="https://bayeast.org/vren/" target="_blank" rel="noopener">Bay East VREN page</a></li>
+        <li><a href="https://www.sidetrackeats.com" target="_blank" rel="noopener">Sidetrack Bar & Grill</a></li>
       </ul>
     </div>
     <div class="footer-col">
       <h4>Follow us</h4>
       <ul>
-        <li><a href="https://www.facebook.com/MyVREN" target="_blank"><i class="fab fa-facebook-f" style="width:14px;"></i> Facebook</a></li>
-        <li><a href="https://www.instagram.com/valleyrealestatenetworking/" target="_blank"><i class="fab fa-instagram" style="width:14px;"></i> Instagram</a></li>
+        <li><a href="https://www.facebook.com/MyVREN" target="_blank" rel="noopener"><i class="fab fa-facebook-f" style="width:14px;"></i> Facebook</a></li>
+        <li><a href="https://www.instagram.com/valleyrealestatenetworking/" target="_blank" rel="noopener"><i class="fab fa-instagram" style="width:14px;"></i> Instagram</a></li>
       </ul>
       <div style="margin-top:20px;">
-        <h4>Main contact</h4>
+        <h4>General questions</h4>
         <ul><li><a href="mailto:vren.sponsorship@gmail.com">vren.sponsorship@gmail.com</a></li></ul>
       </div>
     </div>
   </div>
   <div class="footer-bottom">
     <p>© 2026 Valley Real Estate Network (VREN). All rights reserved.</p>
-    <div class="footer-socials">
-      <a href="https://www.facebook.com/MyVREN" target="_blank"><i class="fab fa-facebook-f"></i></a>
-      <a href="https://www.instagram.com/valleyrealestatenetworking/" target="_blank"><i class="fab fa-instagram"></i></a>
-    </div>
   </div>
   <div class="footer-disclaimer">
     Any references to, or information about vendors, service providers, and/or services not directly provided by the Bay East Association of REALTORS® do not constitute an endorsement or recommendation by Bay East. It is your responsibility to verify and investigate providers and services, and/or obtain your own professional advisor for all advice on such vendors, service providers, and/or services.
@@ -1416,41 +1429,54 @@
 </footer>
 
 <script>
-  // Slideshow
+{
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Slideshow (paused for visitors who turn on reduced motion)
   let current = 0;
   const slides = document.querySelectorAll('.hero-slide');
   const dots = document.querySelectorAll('.dot');
-  function goToSlide(n) {
+  window.goToSlide = function (n) {
     slides[current].classList.remove('active'); dots[current].classList.remove('active');
     current = n; slides[current].classList.add('active'); dots[current].classList.add('active');
-  }
-  setInterval(() => goToSlide((current + 1) % slides.length), 5500);
+  };
+  if (!reduceMotion) setInterval(() => goToSlide((current + 1) % slides.length), 5500);
 
   // Scroll reveal
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObserver.unobserve(e.target); } });
   }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
-  // Mobile nav
-  function toggleMenu() {
-    const links = document.querySelector('.nav-links');
-    const cta = document.querySelector('.nav-cta');
-    if (links.style.display === 'flex') {
-      links.style.display = 'none'; cta.style.display = 'none';
-    } else {
-      links.style.cssText = 'display:flex;flex-direction:column;position:absolute;top:68px;left:0;right:0;background:rgba(13,13,13,0.98);padding:20px 24px;gap:16px;z-index:999;backdrop-filter:blur(16px);';
-      cta.style.cssText = 'display:block;margin:0 24px 20px;text-align:center;position:absolute;top:252px;left:0;right:0;z-index:999;';
-    }
+  // Mobile menu
+  const nav = document.getElementById('site-nav');
+  const toggle = document.getElementById('nav-toggle');
+  function setMenu(open) {
+    nav.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    toggle.innerHTML = open ? '<i class="fas fa-xmark"></i>' : '<i class="fas fa-bars"></i>';
   }
+  toggle.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+  document.querySelectorAll('#nav-links a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
-  // Smooth scroll
-  document.querySelectorAll('a[href^="#"]').forEach(a => {
-    a.addEventListener('click', e => {
-      const t = document.querySelector(a.getAttribute('href'));
-      if (t) { e.preventDefault(); window.scrollTo({ top: t.offsetTop - 68, behavior: 'smooth' }); }
-    });
-  });
+  // Next meeting: the next Friday (Pacific time) that is not on the No Meeting Dates list
+  try {
+    const off = new Set([...document.querySelectorAll('[data-date]')].map(li => li.dataset.date));
+    const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Los_Angeles' }));
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    const key = x => x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0');
+    let add = (5 - today.getDay() + 7) % 7;
+    if (add === 0 && now.getHours() >= 10) add = 7;   // after 10 AM on a Friday, look ahead
+    const d = new Date(today); d.setDate(d.getDate() + add);
+    for (let i = 0; i < 60 && off.has(key(d)); i++) d.setDate(d.getDate() + 7);
+    const isToday = key(d) === key(today);
+    const long = d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+    document.getElementById('nm-label').textContent = 'Next meeting';
+    document.getElementById('nm-date').textContent = isToday ? 'Today' : long;
+  } catch (e) { /* the default text stays in place */ }
+}
 </script>
 </body>
 </html>
