@@ -476,7 +476,8 @@
     .sp-qr img { display: block; width: 100%; max-width: 168px; height: auto; margin: 0 auto; padding: 8px; background: white; border-radius: 6px; image-rendering: pixelated; }
     .sp-qr span { display: block; margin-top: 10px; color: var(--teal-light); font-weight: 600; font-size: 0.9rem; transition: color 0.2s; }
     .sp-qr:hover span { color: white; }
-    .sp-soldout { margin-top: auto; padding: 12px 14px; border-radius: 4px; border: 1.5px solid rgba(255,255,255,0.15); color: rgba(255,255,255,0.65); font-weight: 600; font-size: 0.9rem; }
+    .sp-qr.sold img { opacity: 0.55; }
+    .sp-qr.sold span, .sp-qr.sold:hover span { color: rgba(255,255,255,0.65); }
     .sponsor-contact .sp-btn { display: block; padding: 12px 22px; margin-bottom: 8px; border-radius: 4px; background: var(--teal); color: white; font-size: 0.95rem; text-align: center; transition: background 0.2s; }
     .sponsor-contact .sp-btn:hover { background: var(--teal-dark); }
     .sponsor-contact {
@@ -744,7 +745,7 @@
       <h3>Admission</h3>
       <div class="big">$5</div>
       <p>Includes a breakfast burrito or pastries, plus coffee or tea</p>
-      <p class="fp">Coming most weeks? The <strong>Annual FastPass ($175)</strong> covers every 2027 meeting and pays for itself after 35 visits.<br><a class="mc-link" href="mailto:trinna.sycip@pmpmortgage.com?subject=VREN%202027%20Annual%20FastPass">Get a FastPass</a></p>
+      <p class="fp">Coming most weeks? The <strong>Annual FastPass ($175)</strong> covers every 2027 meeting and pays for itself after 35 visits.<br><a class="mc-link" href="https://checkout.square.site/merchant/MLAMNVEADV78X/checkout/W5UTFJO7CC4RRBY5R3RDGERU?src=sheet" target="_blank" rel="noopener">Get a FastPass</a></p>
     </div>
     <div class="meeting-card reveal reveal-delay-4">
       <i class="fas fa-map-marker-alt"></i>
@@ -932,7 +933,10 @@
         <li><i class="fas fa-check"></i>One 2-minute presentation during the quarter</li>
         <li><i class="fas fa-check"></i>Shared sponsor slide</li>
       </ul>
-      <div class="sp-soldout">Sold out</div>
+      <div class="sp-qr sold">
+        <img src="images/qr/coffee.png" alt="QR code for Coffee Sponsor (sold out)" width="600" height="600" loading="lazy">
+        <span>Sold out</span>
+      </div>
     </div>
     <div class="sponsor-card reveal">
       <div class="sponsor-badge">3 spots left!</div>
