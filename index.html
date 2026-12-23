@@ -472,10 +472,13 @@
     .sponsor-benefits li { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.07); color: rgba(255,255,255,0.8); font-size: 0.93rem; line-height: 1.5; }
     .sponsor-benefits li:last-child { border-bottom: none; }
     .sponsor-benefits li i { color: var(--teal); font-size: 0.75rem; margin-top: 5px; flex-shrink: 0; }
-    .sp-btn { margin-top: auto; display: block; padding: 12px 14px; border-radius: 4px; border: 1.5px solid rgba(61,196,181,0.6); color: var(--teal-light); font-weight: 600; font-size: 0.9rem; text-decoration: none; transition: background 0.2s, color 0.2s, border-color 0.2s; }
-    .sp-btn:hover { background: var(--teal); border-color: var(--teal); color: white; }
-    .sponsor-card.featured .sp-btn { background: var(--teal); border-color: var(--teal); color: white; }
-    .sponsor-card.featured .sp-btn:hover { background: var(--teal-dark); border-color: var(--teal-dark); }
+    .sp-qr { margin-top: auto; display: block; text-decoration: none; }
+    .sp-qr img { display: block; width: 100%; max-width: 168px; height: auto; margin: 0 auto; padding: 8px; background: white; border-radius: 6px; image-rendering: pixelated; }
+    .sp-qr span { display: block; margin-top: 10px; color: var(--teal-light); font-weight: 600; font-size: 0.9rem; transition: color 0.2s; }
+    .sp-qr:hover span { color: white; }
+    .sp-soldout { margin-top: auto; padding: 12px 14px; border-radius: 4px; border: 1.5px solid rgba(255,255,255,0.15); color: rgba(255,255,255,0.65); font-weight: 600; font-size: 0.9rem; }
+    .sponsor-contact .sp-btn { display: block; padding: 12px 22px; margin-bottom: 8px; border-radius: 4px; background: var(--teal); color: white; font-size: 0.95rem; text-align: center; transition: background 0.2s; }
+    .sponsor-contact .sp-btn:hover { background: var(--teal-dark); }
     .sponsor-contact {
       max-width: 760px; margin: 0 auto; position: relative;
       background: rgba(40,168,154,0.09); border: 1px solid rgba(40,168,154,0.3);
@@ -840,7 +843,7 @@
     <div class="sp-head reveal"><h3>Year-Round Sponsorships</h3><p>Sponsorships and passes that cover all of 2027</p></div>
     <div class="sp-grid sp-4">
     <div class="sponsor-card reveal">
-      <div class="sponsor-badge muted">Limit 2</div>
+      <div class="sponsor-badge">1 spot left!</div>
       <h4>Elite Sponsor</h4>
       <div class="sponsor-price">$1,000</div>
       <div class="sponsor-period">per year</div>
@@ -851,7 +854,10 @@
         <li><i class="fas fa-check"></i>Recognition on sponsor slide</li>
         <li><i class="fas fa-check"></i>Marketing materials displayed on tables during your presentation</li>
       </ul>
-      <a class="sp-btn" href="mailto:trinna.sycip@pmpmortgage.com?subject=VREN%202027%20sponsorship%3A%20Elite%20Sponsor">Request this sponsorship</a>
+      <a class="sp-qr" href="https://checkout.square.site/merchant/MLAMNVEADV78X/checkout/PTQEGLQCRZJBO3MWNYWABHFC?src=sheet" target="_blank" rel="noopener" aria-label="Pay for Elite Sponsor on Square">
+        <img src="images/qr/elite.png" alt="QR code to pay for Elite Sponsor" width="600" height="600" loading="lazy">
+        <span>Scan or tap to pay</span>
+      </a>
     </div>
     <div class="sponsor-card featured reveal">
       <div class="sponsor-badge">Best value</div>
@@ -863,7 +869,10 @@
         <li><i class="fas fa-check"></i>All Annual Sponsor benefits included</li>
         <li><i class="fas fa-check"></i>Entrance to every meeting during 2027</li>
       </ul>
-      <a class="sp-btn" href="mailto:trinna.sycip@pmpmortgage.com?subject=VREN%202027%20sponsorship%3A%20Annual%20Sponsor%20%2B%20FastPass">Request this sponsorship</a>
+      <a class="sp-qr" href="https://checkout.square.site/merchant/MLAMNVEADV78X/checkout/VWMRNADJY2AFR6NSV5PCQFEK?src=sheet" target="_blank" rel="noopener" aria-label="Pay for Annual Sponsor + FastPass on Square">
+        <img src="images/qr/annual-fastpass.png" alt="QR code to pay for Annual Sponsor + FastPass" width="600" height="600" loading="lazy">
+        <span>Scan or tap to pay</span>
+      </a>
     </div>
     <div class="sponsor-card reveal">
       <h4>Annual Sponsor</h4>
@@ -875,7 +884,10 @@
         <li><i class="fas fa-check"></i>One 2-minute speaking opportunity about your industry (educational content only)</li>
         <li><i class="fas fa-check"></i>Display marketing materials on the sponsor table each week</li>
       </ul>
-      <a class="sp-btn" href="mailto:trinna.sycip@pmpmortgage.com?subject=VREN%202027%20sponsorship%3A%20Annual%20Sponsor">Request this sponsorship</a>
+      <a class="sp-qr" href="https://checkout.square.site/merchant/MLAMNVEADV78X/checkout/Z6U44JJMJ4MQ5WEXULEOFNGE?src=sheet" target="_blank" rel="noopener" aria-label="Pay for Annual Sponsor on Square">
+        <img src="images/qr/annual.png" alt="QR code to pay for Annual Sponsor" width="600" height="600" loading="lazy">
+        <span>Scan or tap to pay</span>
+      </a>
     </div>
     <div class="sponsor-card reveal">
       <h4>Annual FastPass</h4>
@@ -884,7 +896,10 @@
       <ul class="sponsor-benefits">
         <li><i class="fas fa-check"></i>Entrance to every meeting during 2027</li>
       </ul>
-      <a class="sp-btn" href="mailto:trinna.sycip@pmpmortgage.com?subject=VREN%202027%20sponsorship%3A%20Annual%20FastPass">Get a FastPass</a>
+      <a class="sp-qr" href="https://checkout.square.site/merchant/MLAMNVEADV78X/checkout/W5UTFJO7CC4RRBY5R3RDGERU?src=sheet" target="_blank" rel="noopener" aria-label="Pay for Annual FastPass on Square">
+        <img src="images/qr/fastpass.png" alt="QR code to pay for Annual FastPass" width="600" height="600" loading="lazy">
+        <span>Scan or tap to pay</span>
+      </a>
     </div>
     </div>
   </div>
@@ -893,6 +908,7 @@
     <div class="sp-head reveal"><h3>Spotlight Sponsorships</h3><p>Shorter commitments with speaking time and featured recognition</p></div>
     <div class="sp-grid sp-4">
     <div class="sponsor-card reveal">
+      <div class="sponsor-badge">10 spots left!</div>
       <h4>Monthly Room Sponsor</h4>
       <div class="sponsor-price">$200</div>
       <div class="sponsor-period">per month</div>
@@ -902,9 +918,13 @@
         <li><i class="fas fa-check"></i>3-minute speaking during your month of sponsorship</li>
         <li><i class="fas fa-check"></i>Marketing materials on table on day of presentation</li>
       </ul>
-      <a class="sp-btn" href="mailto:trinna.sycip@pmpmortgage.com?subject=VREN%202027%20sponsorship%3A%20Monthly%20Room%20Sponsor">Request this sponsorship</a>
+      <a class="sp-qr" href="https://checkout.square.site/merchant/MLAMNVEADV78X/checkout/RT5WIRSXEXDHHVASU27QLU6K?src=sheet" target="_blank" rel="noopener" aria-label="Pay for Monthly Room Sponsor on Square">
+        <img src="images/qr/monthly.png" alt="QR code to pay for Monthly Room Sponsor" width="600" height="600" loading="lazy">
+        <span>Scan or tap to pay</span>
+      </a>
     </div>
     <div class="sponsor-card reveal">
+      <div class="sponsor-badge muted">SOLD OUT!</div>
       <h4>Coffee Sponsor</h4>
       <div class="sponsor-price">$200</div>
       <div class="sponsor-period">per quarter</div>
@@ -912,9 +932,10 @@
         <li><i class="fas fa-check"></i>One 2-minute presentation during the quarter</li>
         <li><i class="fas fa-check"></i>Shared sponsor slide</li>
       </ul>
-      <a class="sp-btn" href="mailto:trinna.sycip@pmpmortgage.com?subject=VREN%202027%20sponsorship%3A%20Coffee%20Sponsor">Request this sponsorship</a>
+      <div class="sp-soldout">Sold out</div>
     </div>
     <div class="sponsor-card reveal">
+      <div class="sponsor-badge">3 spots left!</div>
       <h4>Supplies Sponsor</h4>
       <div class="sponsor-price">$200</div>
       <div class="sponsor-period">per quarter</div>
@@ -922,9 +943,13 @@
         <li><i class="fas fa-check"></i>One 2-minute presentation during the quarter</li>
         <li><i class="fas fa-check"></i>Shared sponsor slide</li>
       </ul>
-      <a class="sp-btn" href="mailto:trinna.sycip@pmpmortgage.com?subject=VREN%202027%20sponsorship%3A%20Supplies%20Sponsor">Request this sponsorship</a>
+      <a class="sp-qr" href="https://checkout.square.site/merchant/MLAMNVEADV78X/checkout/GKKNRIECHXWKA7KLXNJZQJSZ?src=sheet" target="_blank" rel="noopener" aria-label="Pay for Supplies Sponsor on Square">
+        <img src="images/qr/supplies.png" alt="QR code to pay for Supplies Sponsor" width="600" height="600" loading="lazy">
+        <span>Scan or tap to pay</span>
+      </a>
     </div>
     <div class="sponsor-card reveal">
+      <div class="sponsor-badge">1 spot left!</div>
       <h4>SuperTour Sponsor</h4>
       <div class="sponsor-price">$500</div>
       <div class="sponsor-period">per 6 months</div>
@@ -935,18 +960,22 @@
         <li><i class="fas fa-check"></i>Logo/photo on SuperTour sheet</li>
         <li><i class="fas fa-check"></i>Draw the SuperTour winner</li>
       </ul>
-      <a class="sp-btn" href="mailto:trinna.sycip@pmpmortgage.com?subject=VREN%202027%20sponsorship%3A%20SuperTour%20Sponsor">Request this sponsorship</a>
+      <a class="sp-qr" href="https://checkout.square.site/merchant/MLAMNVEADV78X/checkout/4BNVTXX7LMOBBILEC2762V42?src=sheet" target="_blank" rel="noopener" aria-label="Pay for SuperTour Sponsor on Square">
+        <img src="images/qr/supertour.png" alt="QR code to pay for SuperTour Sponsor" width="600" height="600" loading="lazy">
+        <span>Scan or tap to pay</span>
+      </a>
     </div>
     </div>
   </div>
 
   <div class="sponsor-contact reveal">
     <div>
-      <p>Questions, or ready to sign up? Contact</p>
+      <p>Questions about sponsoring? Contact</p>
       <div class="name">Trinna Sycip</div>
       <p>Treasurer and Sponsorships</p>
     </div>
     <div class="sc-links">
+      <a class="sp-btn" href="mailto:trinna.sycip@pmpmortgage.com?subject=VREN%202027%20Sponsorship%20Questions">Sponsorship Questions</a>
       <a href="mailto:trinna.sycip@pmpmortgage.com">trinna.sycip@pmpmortgage.com</a>
       <a href="tel:5103672079">(510) 367-2079</a>
     </div>
