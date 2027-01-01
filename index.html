@@ -574,6 +574,13 @@
     @media (max-width: 1080px) {
       .sp-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
+    /* Mid-size windows: drop the name beside the logo so the menu and button stay on one line */
+    @media (min-width: 961px) and (max-width: 1260px) {
+      nav { padding: 0 32px; }
+      .nav-logo span { display: none; }
+      .nav-links { gap: 20px; }
+      .nav-links a, .nav-cta { white-space: nowrap; }
+    }
     @media (max-width: 960px) {
       .about-features { grid-template-columns: 1fr 1fr; }
       .meeting-grid { grid-template-columns: 1fr 1fr; }
@@ -645,9 +652,9 @@
     <li><a href="#sponsor">Sponsorship</a></li>
     <li><a href="#annual-sponsors">Sponsors</a></li>
     <li><a href="#contact">Contact</a></li>
-    <li class="nav-li-cta"><a href="#meeting">Attend a meeting</a></li>
+    <li class="nav-li-cta"><a href="https://vren-submissions.vercel.app" target="_blank" rel="noopener">Submit for SuperTour</a></li>
   </ul>
-  <a href="#meeting" class="nav-cta">Attend a meeting</a>
+  <a href="https://vren-submissions.vercel.app" target="_blank" rel="noopener" class="nav-cta">Submit for SuperTour</a>
   <button class="nav-hamburger" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
 </nav>
 
